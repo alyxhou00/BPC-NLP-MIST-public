@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+# LibreOffice/OpenOffice lock files (created while a CSV/spreadsheet is open)
+.~lock.*#
+# MS Office owner/temp files (created while a workbook/doc is open)
+~$*
+
+# Extracted dataset folders and ignored files
+/dataset/
+/raw_pdf/
+/translation_llm/localized_json/
+/translation_llm/*.jsonl
+/llm_experiments/results/
+/llm_experiments/analysis_output/
+/llm_experiments/.llm_cache/*
+!/llm_experiments/.llm_cache/.gitkeep

@@ -1,0 +1,26 @@
+{
+  "id": "022024010100",
+  "context": "Hier sind einige Verbformen im Korjakischen sowie deren Übersetzungen ins Deutsche:\n\n1. təjekmiņŋənet: ich werde sie(Zw) fangen\n2. kekmiņŋənew: du fängst sie(Mz)\n3. mətəlhun: wir(Zw) haben ihn gesehen\n4. kujguŋnet: du beißt sie(Zw)\n5. kinuheņŋətək: ihr(Zw) wartet auf mich\n6. nekmitən: sie haben ihn gefangen\n7. mətkolholaŋən: wir(Mz) sehen ihn\n8. mətuhennet: wir(Zw) haben auf sie(Zw) gewartet\n9. enanŋevlatək: ihr(Mz) habt mich geschickt\n10. tuhettək: ich habe auf euch(Zw) gewartet\n11. məccuheņŋətək: wir(Zw) werden auf euch(Zw) warten\n12. inekmittək: ihr(Zw) habt mich gefangen\n13. təjelleŋən: ich werde ihn führen\n14. nekulhuŋnew: sie sehen sie(Mz)\n15. najalholaŋtək: sie werden euch(Mz) sehen\n16. məccenŋivŋənew: wir(Zw) werden sie(Mz) schicken\n17. nejenŋivŋənet: sie werden sie(Zw) schicken\n18. məccallalaŋtək: wir(Zw) werden euch(Mz) führen, wir(Mz) werden euch(Mz) führen, wir(Mz) werden euch(Zw) führen",
+  "query": "Übersetze ins Deutsche:\n19. kulleŋən\n20. jinejguŋtək\n21. tekminnew\n22. təjohallaŋtək\n23. mətkonŋevlaŋən",
+  "footnote": "Korjakisch gehört zur tschuktscho-kamtschadalischen Sprachfamilie. Es wird von ungefähr 1665 Menschen im äußersten Osten Sibiriens gesprochen. ə = e im Wort Sprache. c = tsch in tschüss. g = r im Wort rot. j = j im Wort ja. ņ ≈gn im Wort Kognak. ŋ = ng im Wort lang. h und w sind Konsonanten.",
+  "answer": [
+    "du führst ihn",
+    "ihr(Zw) werdet mich beißen",
+    "ich habe sie(Mz) gefangen",
+    "ich werde auf euch(Mz) warten",
+    "wir(Mz) schicken ihn"
+  ],
+  "explanation": "",
+  "work_lang": "eng_Latn",
+  "instr_lang": "deu_Latn",
+  "task_lang": [
+    "kpy_Latn"
+  ],
+  "task_type": "translation",
+  "translation_ordering": "rosetta-stone",
+  "problem_category": [
+    "morphology",
+    "syntax"
+  ],
+  "eval_type": "single"
+}

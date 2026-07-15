@@ -1,0 +1,25 @@
+{
+  "id": "032015010100",
+  "context": "納瓦特爾語:\n1. mahtlactli-on-cë × mahtlactli = mäcuïl-pöhualli-om-mahtlactli \n2. cem-pöhualli × öme = öm-pöhualli\n3. yë-pöhualli-on-chicöme + mahtlactli-on-nähui = näuh-pöhualli-on-cë\n4. mäcuïlli + öme = chicöme\n5. mahtlactli-om-ëyi × ëyi = cem-pöhualli-on-caxtölli-on-nähui\n6. mäcuïlli × ëyi = caxtölli\n\n阿蘭姆巴語:\n7. ngámbi + ngámbi = ngámbi × yànparo\n8. ngámbi + asàr = tambaroy\n9. yànparo tàxwo + fete asàr tàxwo = yànparo fete\n10. yenówe × yenówe tàxwo = fete yenówe tàxwo\n11. nimbo × fete = tarumba\n12. nimbo + yànparo tàxwo = yenówe tàxwo\n\n[納瓦特爾語] = [阿蘭姆巴語]\n13. yë-tzontli-on-näuh-pöhualli-on-caxtölli-on-cë = ndamno\n14. cen-tzontli-on-cem-pöhualli-om-mahtlactli-om-öme = yànparo tarumba\n15. cen-tzontli = tarumba tambaroy fete asàr\n16. cen-xiquipilli = weremeke tarumba nimbo yànparo",
+  "query": "用阿拉伯數字寫出(13--16)的等式和表示的數.",
+  "footnote": "古典納瓦特爾語屬於猶他–阿茲特克語系, 是墨西哥阿茲特克帝國的語言.\n阿蘭姆巴語(亦稱為塞基語, 塞基塞塔維語或北莫爾黑德語)屬於中–南巴布亚語系. 在巴布亞紐幾內亞, 約有970人使用該語言.",
+  "answer": [
+    "1296",
+    "432",
+    "400",
+    "8000"
+  ],
+  "explanation": "",
+  "work_lang": "eng_Latn",
+  "instr_lang": "cmn_Hans",
+  "task_lang": [
+    "nci_Latn",
+    "stk_Latn"
+  ],
+  "task_type": "text_to_num",
+  "translation_ordering": "rosetta-stone",
+  "problem_category": [
+    "number_systems"
+  ],
+  "eval_type": "simple"
+}

@@ -1,0 +1,43 @@
+You are assembling final field values for FOUR Taiwanese script variants — 全漢、漢羅、白話字 (POJ)、臺羅 (TL) — of a linguistics exam problem, by slotting already-finalised, human-reviewed Taiwanese instruction text into the structure of the original Chinese field.
+
+For each field listed below you are given:
+- The full Chinese field. It is a mix of:
+    • Natural-language instruction text written by the exam authors — setup instructions, table/column headers, bridging or transitional sentences between data blocks, query headers and directives, closing instructions, and the footnote's language-background sentence(s) (Part 1).
+    • Corpus / data content — word lists, example forms and glosses, numbers, parenthesised blanks, query items, English content, technical/phonetic notes (footnote Parts 2 & 3), etc.
+- FOUR finalised Taiwanese instruction-text fragments for that field — one per script variant. These have already been translated, cross-checked across all four variants for lexical/terminology consistency, and reviewed and corrected by a human. Treat them as FINAL and authoritative — they are not drafts.
+
+════════════════════════════════════════
+Your task
+════════════════════════════════════════
+For each field, and for each of the four variants, reconstruct the full field value by:
+  - Replacing every instruction block — table/column headers, bridging/transitional sentences, query headers, directives, closing instructions, and footnote Part 1 — with the corresponding finalised Taiwanese fragment for that variant, in the same order and position the matching Chinese instruction text occupies in the source field.
+  - Copying every corpus block — word lists, example data, query items, glosses, numbers, parenthesised blanks, English content, technical/phonetic notes, footnote Parts 2 & 3, etc. — EXACTLY as it appears in the Chinese field, character for character, completely untouched.
+  - Copying the provided finalised fragment VERBATIM — do not edit, retranslate, "improve", correct, or otherwise alter a single character of it. Your job is purely to place it correctly, not to refine it.
+  - If a finalised fragment is an empty string for a given variant/field, there is no separate instruction block to slot in there — that field then consists solely of its corpus content; do not insert anything in its place.
+  - Preserving the original layout (paragraph breaks, ordering of instruction vs. corpus blocks, spacing between blocks) so the result matches the Chinese field's structure and reads naturally.
+
+Field-specific reminders:
+  - "context": replace every instruction block (including table headers and bridging/transitional sentences); keep all corpus blocks EXACTLY as in the Chinese.
+  - "query": replace every query header, bridging instruction, and closing instruction; keep all query items EXACTLY as in the Chinese.
+  - "footnote": replace Part 1; keep Parts 2 and 3 EXACTLY as in the Chinese.
+
+The labels "全漢/漢羅/POJ/TL fragment:" below are input labels only; do NOT include them in your output.
+
+════════════════════════════════════════
+Fields to assemble
+════════════════════════════════════════
+{compose_fields_block}
+════════════════════════════════════════
+Output
+════════════════════════════════════════
+Output a single JSON object. It must contain exactly one key per field listed above — using these field names: {output_field_list} — and nothing else. Each field maps to an object with exactly these four keys: "Taiwanese-全漢", "Taiwanese-漢羅", "Taiwanese-POJ", "Taiwanese-TL", each holding the full assembled field value (finalised Taiwanese instruction text + Chinese corpus unchanged) for that variant. Example shape:
+{
+  "<field name>": {
+    "Taiwanese-全漢": "<full field: 全漢 instruction text + Chinese corpus unchanged>",
+    "Taiwanese-漢羅": "<…same, in 漢羅…>",
+    "Taiwanese-POJ":  "<…same, in POJ…>",
+    "Taiwanese-TL":   "<…same, in TL…>"
+  }
+}
+
+Make sure the JSON is parsable with json.loads() in Python. Output only the JSON object and nothing else.

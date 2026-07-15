@@ -1,0 +1,7 @@
+python-dotenv
+pandas
+requests
+pymupdf
+PyQt6==6.7.1
+matplotlib
+openpyxl

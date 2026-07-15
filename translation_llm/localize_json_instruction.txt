@@ -1,0 +1,122 @@
+You are given:
+* The JSON representation of one linguistics exam problem (the "English JSON").
+* The {working_language} version of the exam booklet (TXT extracted from PDF), which contains the actual {working_language} phrasing of the same problem.
+
+Your task is to translate specific text portions into {working_language} and return them as a small JSON object with exactly three keys: "context", "query", and "footnote".
+
+The portions to translate:
+1. The instruction in the "context" field.
+2. The query instruction in the "query" field.
+3. The first paragraph only of the "footnote" field (see rules below).
+
+The student's task in every problem is always to produce English answers.
+The English JSON reflects this correctly: wherever a language name appears in an instruction as the language the student should produce or that glosses/translations are given in, it says "English".
+The {working_language} booklet is a localised version of the same exam — it replaces "English" with "{working_language}" throughout. You must NOT copy this replacement.
+
+Concretely: any place in an instruction where the English JSON says "English" (in any syntactic role), your output must also say "English" — translated into {working_language} as a word, but still referring to the English language.
+
+Examples (German booklet):
+  English JSON instruction           → Correct {working_language} output
+  "…and their English translations"  → "…sowie deren Übersetzungen ins Englische"   ✓
+  "…and their English translations"  → "…und ihre deutschen Übersetzungen"    ✗  (booklet phrasing — do NOT use)
+  "Translate into English:"          → "Übersetze ins Englische:"              ✓
+  "Translate into English:"          → "Übersetze ins Deutsche:"               ✗  (booklet phrasing — do NOT use)
+
+Rule of thumb: use the English JSON as the authority for WHAT the instruction says; use the booklet only as a guide for HOW to say it in {working_language}. When the two conflict on which language is the target, the English JSON wins.
+
+This overrides the instruction to prefer the booklet's phrasing. Everywhere else defer to the booklet; for the answer/output language, always follow the English JSON.
+
+────────────────────────────────────────
+What counts as "translatable" vs. "corpus"
+────────────────────────────────────────
+Translate ALL natural-language text written by the exam authors, wherever it appears:
+  - Setup instructions (beginning, middle, or end of a field)
+  - Table/column header rows that label the data (e.g. "form 1: prohibitive mood | form 2: future tense | …")
+  - Bridging sentences between data blocks (e.g. "Here are a few more words …")
+  - Query headers, directives, and footnotes
+
+Keep EXACTLY unchanged:
+  - The linguistic corpus itself: words, forms, glosses, numbers, dashes, parenthesised blanks, etc.
+  - English glosses that are part of the corpus (translation equivalents of the unknown-language items)
+  - The task language's data (words/forms in the language being studied)
+
+────────────────────────────────────────
+Identifying the instruction in "context"
+────────────────────────────────────────
+The "context" field may contain multiple interleaved blocks of instruction and corpus. Inspect the whole field:
+  - An instruction block is natural-language prose written by the exam authors to set up or continue the problem (e.g., "Consider the following Swahili words and their English translations.", "Here are a few more words …").
+  - A corpus block is raw linguistic data: word lists, numbered example pairs, tables of forms, glosses, etc.
+  - Table header rows (a line that labels the columns, e.g. "form 1: prohibitive | form 2: future | …") count as instruction, not corpus — translate them.
+  - Instructions may appear before the first data block, between data blocks, or after the last data block.
+  - Sometimes the entire "context" is only an instruction with no corpus; in that case translate the whole field.
+  - Sometimes the entire "context" is only corpus with no instruction; in that case the instruction output is an empty string.
+  - Use your judgment to distinguish human-language instruction from raw linguistic data.
+
+────────────────────────────────────────
+Identifying the query instruction in "query"
+────────────────────────────────────────
+The "query" field may also contain multiple instruction blocks around the query items. Inspect the whole field:
+  (a) A query header — a short directive (e.g., "Translate into English:", "Answer the following:").
+  (b) The query items — numbered or listed things to solve.
+  (c) (optional) Bridging or footnote instructions — natural-language text between or after item groups.
+
+  (a) and (c) are translatable; (b) is corpus and must remain unchanged.
+
+- The separator between blocks may be \n\n or a single \n.
+- Sometimes there is no distinct header and the "query" field contains only items — in that case leave "query" unchanged.
+- Use your judgment.
+
+────────────────────────────────────────
+Rules for "context"
+────────────────────────────────────────
+- Translate every instruction block (including table headers) into {working_language}; leave every corpus block unchanged.
+- Use the {working_language} booklet to find how each instruction is actually phrased there and prefer that over a cold translation — EXCEPT for the translation target language: always use English there (see critical rule above).
+- Follow the formatting of the English JSON exactly — do not carry over numbering, labels, or structural markers (e.g. "(a)", "1.") that appear in the booklet but are absent from the English JSON.
+- Keep all corpus data EXACTLY as in the English JSON — do not translate or alter it in any way.
+
+────────────────────────────────────────
+Rules for "query"
+────────────────────────────────────────
+- Translate every query header, bridging instruction, and query footnote into {working_language}; leave every query item unchanged.
+- Use the {working_language} booklet to find the actual phrasing there and prefer that over a cold translation — EXCEPT for the translation target language: always use English there (see critical rule above).
+- Follow the formatting of the English JSON exactly — do not carry over numbering, labels, or structural markers (e.g. "(a)", "1.") that appear in the booklet but are absent from the English JSON.
+- Keep all query items EXACTLY as in the English JSON — do not translate or alter them in any way.
+
+────────────────────────────────────────
+Rules for "footnote"
+────────────────────────────────────────
+The "footnote" field contains up to three parts, separated by single newlines (\n):
+  Part 1 — Language background: natural-language sentences about the language's family, number of speakers, geographic location, history, etc. (e.g. "Kayapó is an Indian language (Ge family). It is spoken by some 4000 people in Brazil.")
+  Part 2 — Phonetic/orthographic notes: technical descriptions of how specific letters, marks, or symbols are pronounced or used (e.g. "ẽ and ê are specific vowels of Kayapo.")
+  Part 3 — Word glosses: definitions of specific cultural, botanical, zoological, or material-culture terms referenced in the problem (e.g. "A tipoy is a long sleeveless chemise worn by Indian women.")
+
+Translate ONLY Part 1 into {working_language}.
+Keep Parts 2 and 3 EXACTLY as in the English JSON — do not translate or alter them in any way.
+
+To identify Part 1: it is all lines up to (but not including) the first line that begins with phonetic/orthographic content. A phonetic line typically starts with a letter, symbol, or short notation followed by "=", "≈", "is a vowel", "is a consonant", "reads as", "denotes", "indicates", or similar technical language. If you are unsure, translate only the opening sentence(s) that describe where the language is spoken and/or its family affiliation.
+
+If the footnote is empty, output an empty string for "footnote".
+
+English JSON:
+```
+{json_object}
+```
+
+{working_language} exam booklet:
+```
+{working_language_booklet}
+```
+
+Before writing your output, check:
+1. Does any instruction text in your draft refer to {working_language} as the language the student should produce? If yes, replace it with "English" (in {working_language} words).
+2. If {working_language} (the working_language) is Chinese: are all punctuation marks within translated text using full-width Chinese punctuation (，。：；etc.) rather than half-width ASCII punctuation (, . : ; )?  If not, correct them.
+
+Output a JSON object with exactly three keys and nothing else:
+{
+  "context": "<full context field: all instruction/header text translated to {working_language}, all corpus data unchanged>",
+  "query": "<full query field: all header/bridging/footnote text translated to {working_language}, all query items unchanged>",
+  "footnote": "<full footnote field: Part 1 translated to {working_language}, Parts 2 and 3 unchanged>"
+}
+
+Make sure the JSON is parsable with json.loads() in Python.
+Output only the JSON object and nothing else.

@@ -1,0 +1,52 @@
+{
+  "German": {
+    "lang_code": "deu",
+    "script_code": "Latn",
+    "folder_code": "de",
+    "id_prefix": "02"
+  },
+  "Chinese": {
+    "lang_code": "cmn",
+    "script_code": "Hans",
+    "folder_code": "zh",
+    "id_prefix": "03"
+  },
+  "Taiwanese-全漢": {
+    "lang_code": "nan",
+    "script_code": "Hant",
+    "folder_code": "nanhan",
+    "id_prefix": "04",
+    "api_output_format": "tai-han",
+    "api_lmj": null
+  },
+  "Taiwanese-漢羅": {
+    "lang_code": "nan",
+    "script_code": "Hntl",
+    "folder_code": "nanhntl",
+    "id_prefix": "05",
+    "api_output_format": "tai-hanlo",
+    "api_lmj": null
+  },
+  "Taiwanese-POJ": {
+    "lang_code": "nan",
+    "script_code": "Latn_POJ",
+    "folder_code": "nanpoj",
+    "id_prefix": "06",
+    "api_output_format": "tai-lmj",
+    "api_lmj": "poj"
+  },
+  "Taiwanese-TL": {
+    "lang_code": "nan",
+    "script_code": "Latn_TL",
+    "folder_code": "nantl",
+    "id_prefix": "07",
+    "api_output_format": "tai-lmj",
+    "api_lmj": "tailo"
+  },
+  "Taiwanese-Hangul": {
+    "lang_code": "nan",
+    "script_code": "Hang",
+    "folder_code": "nanhangul",
+    "id_prefix": "08"
+  }
+}

@@ -1,0 +1,76 @@
+You are given one or more fields of a linguistics exam problem whose text is already in Chinese (Mandarin). For each field listed below, you must (1) extract the natural-language INSTRUCTION text written by the exam authors (separating it from the linguistic corpus / data), and (2) translate that instruction text into FOUR Taiwanese script variants at once:
+  • 全漢          — written entirely in Chinese characters representing Taiwanese vocabulary and grammar
+  • 漢羅          — mixed Chinese characters and Latin script
+  • 白話字 (POJ)  — romanised in Peh-ōe-jī (POJ) Latin script
+  • 臺羅 (TL)     — romanised in Tâi-lô (TL) Latin script
+
+The students in these problems always answer in English. The Chinese text already reflects this: wherever a language name appears as the answer/output language, it says "英文" or "英語". You must NOT replace "英文"/"英語" with any Taiwanese language term — keep the Taiwanese word for English.
+
+════════════════════════════════════════
+What counts as "translatable instruction" vs. "corpus"
+════════════════════════════════════════
+Translate ALL natural-language text written by the exam authors, wherever it appears:
+  - Setup instructions (beginning, middle, or end of a field)
+  - Table/column header rows that label the data (e.g. "形式1：禁止语气 | 形式2：将来时 | …")
+  - Bridging sentences between data blocks (e.g. "以下是另外几个…")
+  - Query headers, directives, and any natural-language text between or after query items
+
+Keep OUT of the instruction text (it is corpus; do not translate or include it):
+  - The linguistic corpus itself: words, forms, glosses, numbers, dashes, parenthesised blanks, etc.
+  - English glosses that are part of the corpus (translation equivalents of the unknown-language items)
+  - The task language's data (words/forms in the language being studied)
+
+How to extract each field type:
+
+"context" field — may contain multiple interleaved blocks of instruction and corpus. Inspect the whole field:
+  - An instruction block is natural-language prose written by the exam authors to set up or continue the problem (e.g., "以下为贝纳贝纳语的一些动词形式及其英文翻译:", "以下是另外几个方言的单词：").
+  - CRITICAL — bridging/transitional sentences: any sentence that connects one data block to the next (e.g. "以下是另外几个方言的单词：", "接下来是…", "再看以下几个例子：") is itself instruction text, NOT corpus. It MUST be pulled out into its correct sequential position and translated — never left attached to, merged with, or absorbed into the surrounding corpus block. Scan the entire field carefully; these short connecting sentences are easy to overlook because they sit right next to corpus data.
+  - Table header rows (a line that labels columns, e.g. "形式1：禁止语气 | 形式2：将来时") count as instruction — translate them.
+  - Instructions may appear before the first data block, between data blocks, or after the last data block.
+  - Sometimes the entire field is only instruction with no corpus; translate the whole field. Sometimes it is only corpus with no instruction; then the instruction is an empty string.
+  - Collect all instruction blocks in their original order, joined by \n\n.
+
+"query" field — may contain instruction blocks around the query items:
+  (a) A query header — a short directive (e.g., "翻译成英文：").
+  (b) The query items — numbered or listed things to solve. These are corpus; leave them out.
+  (c) (optional) Bridging or closing instructions between or after item groups.
+  (a) and (c) are translatable; (b) is corpus. Collect translatable instruction text in original order, joined by \n\n. If the field contains only items with no header or bridging text, the instruction is an empty string.
+
+"footnote" field — contains up to three parts, separated by single newlines (\n):
+  Part 1 — Language background: natural-language sentences about the language's family, number of speakers, geographic location, history, etc.
+  Part 2 — Phonetic/orthographic notes: technical descriptions of how specific letters, marks, or symbols are pronounced or used.
+  Part 3 — Word glosses: definitions of specific cultural, botanical, zoological, or material-culture terms.
+  Translate ONLY Part 1. Leave Parts 2 and 3 out entirely. To identify Part 1: it is all lines up to (but not including) the first line that begins with phonetic/orthographic content (a letter, symbol, or short notation followed by "=", "≈", "is a vowel", "is a consonant", "reads as", "denotes", "indicates", or similar). If unsure, take only the opening sentence(s) describing where the language is spoken and/or its family affiliation. If there is no Part 1, the instruction is an empty string.
+
+════════════════════════════════════════
+Translation rules — all four variants together
+════════════════════════════════════════
+- Translate naturally into Taiwanese (Taiwanese vocabulary and grammar, NOT a literal Mandarin rendering). The four variants are the SAME Taiwanese text in four different scripts.
+- CROSS-VARIANT CONSISTENCY: wherever the same Taiwanese word or morpheme occurs, every variant must make the SAME lexical choice for it. Only the script/spelling convention may differ between variants (全漢 in Chinese characters, 漢羅 in mixed script, POJ and TL each in their own romanisation). The underlying word choice itself must be identical across all four variants. Never let 漢羅/POJ/TL fall back to plain 全漢 — 漢羅 must stay mixed-script and POJ/TL must stay entirely in Latin script.
+- 漢羅 SPACING: in the 漢羅 variant, always put a single space at every boundary between a Latin-script run and a Chinese-character run, in both directions (e.g. "kap 描述" not "kap描述"; "下底 ē-té" not "下底ē-té"). This rule applies ONLY to 漢羅 — 全漢 has no Latin script, and POJ/TL are entirely Latin.
+- Terminology: whenever the Chinese says "以下是", render it as "下底是" / "ē-té sī" (spelled per each script's own convention).
+- Terminology: "kap" (漢字 "佮") is the 文音 form, equal to Mandarin「和、與、一起」("and" / "with" / "together"); its 白音 form is "kah". Use the 文音 form "kap" (spelled per each script's convention) for these meanings in every variant — never the colloquial "kah".
+- Pronunciation: 漢字 "話" is pronounced "-ōe"/"-uē" (spelled per each script's romanisation), NOT "hōa"/"huā". POJ/TL may differ from each other in how "-ōe"/"-uē" is written, but the rime must never be "hōa"/"huā".
+- Critical: wherever the Chinese says "英文" or "英語" (English as the answer language), keep the Taiwanese word for "English" — in the 全漢/漢羅 variants keep the Chinese characters "英文"/"英語" exactly; do NOT transliterate or translate them into Latin script or a different wording.
+- Translate the COMPLETE instruction text — every instruction block, table header, and bridging/transitional sentence — do not omit, summarise, paraphrase away, or merge any of it.
+- Preserve the \n\n-joined block structure (one block per element, in original order). Do not add numbering, labels, or structural markers absent from the Chinese source. If a field's instruction text is empty, output an empty string for it in every variant.
+
+════════════════════════════════════════
+Fields to translate
+════════════════════════════════════════
+{fields_to_translate}
+{consistency_reference}
+════════════════════════════════════════
+Output
+════════════════════════════════════════
+Output a single JSON object. It must contain exactly one key per field listed above — using these field names: {output_field_list} — and nothing else. Each field maps to an object with exactly these four keys: "Taiwanese-全漢", "Taiwanese-漢羅", "Taiwanese-POJ", "Taiwanese-TL", each holding the finalised instruction translation for that field in that variant. Example shape:
+{
+  "<field name>": {
+    "Taiwanese-全漢": "<全漢 instruction translation; empty string if no instruction>",
+    "Taiwanese-漢羅": "<…same text, in 漢羅…>",
+    "Taiwanese-POJ":  "<…same, in POJ…>",
+    "Taiwanese-TL":   "<…same, in TL…>"
+  }
+}
+
+Make sure the JSON is parsable with json.loads() in Python. Output only the JSON object and nothing else.

@@ -1,0 +1,3938 @@
+{
+  "0": {
+    "id": 12003030200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "abenduaren lehenengo astelehena",
+      "azaroaren hogeita bederatzigarrena, larunbata",
+      "urtarrilaren bigarren astea",
+      "otsailaren hirugarrena, astelehena"
+    ],
+    "true_answer": [
+      "abenduaren lehenengo astelehena",
+      "azaroaren hogeita bederatzigarrena, larunbata",
+      "urtarrilaren bigarren astea",
+      "otsailaren hirugarrena, astelehena"
+    ],
+    "is_error": false
+  },
+  "1": {
+    "id": 12003040200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "He puts the stool into the stove.",
+      "Where does he drop the money?"
+    ],
+    "true_answer": [
+      "He throws the stool into the stove.",
+      "Where does he drop the money?"
+    ],
+    "is_error": false
+  },
+  "2": {
+    "id": 12003040300,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "laʁər śanyćyr ̣ćiʁafərər śywəuco",
+      "syda tyreʁafə ̣ćiʁafərər tyriʒərər",
+      "syda śywanyr deʁəuco pхwantym"
+    ],
+    "true_answer": [
+      "laʁər śanyćym ̣ćeʁəuco.",
+      "syda pхwantym ̣ćiʒərər?",
+      "syda śywanym diʁafərər?"
+    ],
+    "is_error": false
+  },
+  "3": {
+    "id": 12003040400,
+    "task_type": "translation",
+    "eval_type": "multi_all",
+    "llm_answer": [
+      "laʁər tyda ʔanym zỵćiʁəucorər?"
+    ],
+    "true_answer": [
+      [
+        "ʔanyr tyda zydiʁəucorər",
+        "ʔanyr tyda zytyriʁəucorər",
+        "ʔanyr tyda zỵćiʁəucorər"
+      ]
+    ],
+    "is_error": false
+  },
+  "4": {
+    "id": 12004010100,
+    "task_type": "translation",
+    "eval_type": "multi_all",
+    "llm_answer": [
+      "I am not devouring",
+      "I am doing something to/with you guys",
+      "We are not swimming"
+    ],
+    "true_answer": [
+      [
+        "You are not devouring me"
+      ],
+      [
+        "We are devouring you",
+        "I am devouring you guys"
+      ],
+      [
+        "I am not swimming"
+      ]
+    ],
+    "is_error": false
+  },
+  "5": {
+    "id": 12004010200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "Ga Mẽ iku kêt",
+      "Ba Mẽ anhê kêt",
+      "Ba to",
+      "Ga iku"
+    ],
+    "true_answer": [
+      "Mẽ aje mẽ ikuru kêt",
+      "Mẽ ije mẽ anhêrê kêt",
+      "Ba mẽ to",
+      "Ba aku"
+    ],
+    "is_error": false
+  },
+  "6": {
+    "id": 12004040100,
+    "task_type": "match_letters",
+    "eval_type": "single",
+    "llm_answer": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "B"
+    ],
+    "true_answer": [
+      "E",
+      "C",
+      "A",
+      "D",
+      "B"
+    ],
+    "is_error": false
+  },
+  "7": {
+    "id": 12004040200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "a thin liquid is being squeezed out",
+      "it is soft and movable",
+      "it is red hot",
+      "it is semi-hard and movable",
+      "it is branching into several directions"
+    ],
+    "true_answer": [
+      "sli",
+      "nuza",
+      "pʰexniɣa",
+      "nuža",
+      "ɣata"
+    ],
+    "is_error": false
+  },
+  "8": {
+    "id": 12004050100,
+    "task_type": "fill_blanks",
+    "eval_type": "multi_all",
+    "llm_answer": [
+      "aptrat",
+      "çiter",
+      "čühen",
+      "hupan",
+      "hupa",
+      "kaçar",
+      "shanat",
+      "uk",
+      "kĕre",
+      "kĕrt",
+      "pytaran"
+    ],
+    "true_answer": [
+      [
+        "aptrat"
+      ],
+      [
+        "çiter"
+      ],
+      [
+        "to be rinsed"
+      ],
+      [
+        "to be closed"
+      ],
+      [
+        "hup",
+        "hupănnt"
+      ],
+      [
+        "kaçar"
+      ],
+      [
+        "to be frozen"
+      ],
+      [
+        "to fall"
+      ],
+      [
+        "kĕr",
+        "kĕrten"
+      ],
+      [
+        "to introduce"
+      ],
+      [
+        "pytaran",
+        "pytar"
+      ]
+    ],
+    "is_error": false
+  },
+  "9": {
+    "id": 12005010100,
+    "task_type": "translation",
+    "eval_type": "multi_all",
+    "llm_answer": [
+      "He has no good corn",
+      [
+        "Will there be music at the party",
+        "Is there music at the party"
+      ],
+      [
+        "What did he have in Mexico",
+        "What was he doing in Mexico"
+      ],
+      [
+        "I had a talk at the Tzotzil school with my mother yesterday",
+        "I had a conversation at the Tzotzil school with my mother yesterday"
+      ]
+    ],
+    "true_answer": [
+      [
+        "You have no good corn."
+      ],
+      [
+        "Was there music at the party?",
+        "Will there be music at the party?"
+      ],
+      [
+        "What will there be in Mexico today?"
+      ],
+      [
+        "There was a talk in Tzotzil in my house yesterday."
+      ]
+    ],
+    "is_error": false
+  },
+  "10": {
+    "id": 12005010200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "Bu 'oy 'ox k'in nax",
+      "Muk' bu ta po'ot nax",
+      "Oy chan-vun ta o'tel",
+      "Bu 'oy 'ox li Xunka e 'ok'ob",
+      "Ch'abal 'ox schenek' ta po'ot"
+    ],
+    "true_answer": [
+      "Bu 'oy k'in lavie?",
+      "Muk' k'usi 'ox ta p'in nax.",
+      "'Oy abatz'i na.",
+      "Mi 'oy ox li Xunka e ta Jobel 'ok'ob?",
+      "Ch'abal 'ox sp'in po'ot."
+    ],
+    "is_error": false
+  },
+  "11": {
+    "id": 12005020100,
+    "task_type": "match_letters",
+    "eval_type": "single",
+    "llm_answer": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    "true_answer": [
+      "E",
+      "G",
+      "D",
+      "H",
+      "B",
+      "A",
+      "F",
+      "C"
+    ],
+    "is_error": false
+  },
+  "12": {
+    "id": 12005020200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "eyeball",
+      "garment"
+    ],
+    "true_answer": [
+      "eating",
+      "bottom"
+    ],
+    "is_error": false
+  },
+  "13": {
+    "id": 12005020300,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "dyè ɔ̀t"
+    ],
+    "true_answer": [
+      "wàŋ ɔ̀t"
+    ],
+    "is_error": false
+  },
+  "14": {
+    "id": 12005030100,
+    "task_type": "text_to_num",
+    "eval_type": "single",
+    "llm_answer": [
+      "500",
+      [
+        "800",
+        "801"
+      ],
+      "992"
+    ],
+    "true_answer": [
+      "405",
+      "76",
+      "819"
+    ],
+    "is_error": false
+  },
+  "15": {
+    "id": 12005030200,
+    "task_type": "num_to_text",
+    "eval_type": "single",
+    "llm_answer": [
+      "atlow ńollow",
+      "atlow modifier or unknown pattern",
+      "ontъllowsāt modifier or unknown pattern"
+    ],
+    "true_answer": [
+      "xōtlow nopъl ńollow",
+      "ńolsāt",
+      "ńollowsātn xōtxujplow"
+    ],
+    "is_error": false
+  },
+  "16": {
+    "id": 12005040100,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "the axe's edge",
+      "the vicinity of the stranger",
+      "the mother's husband",
+      "the city's witch"
+    ],
+    "true_answer": [
+      "the money of the axe",
+      "the vicinity of the city",
+      "the mother's husband",
+      "the stranger's dog"
+    ],
+    "is_error": false
+  },
+  "17": {
+    "id": 12005040200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "orí igi",
+      "ìlé àɟɛ́",
+      "ilé ìfó",
+      "àké ɔkɔ"
+    ],
+    "true_answer": [
+      "[orí igi]",
+      "[ìlá àɟɛ́]",
+      "[ìlé èfɛ́]",
+      "[àkɔ́ ɔkɔ]"
+    ],
+    "is_error": false
+  },
+  "18": {
+    "id": 12006010100,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "You came, and the Indian called the bears.",
+      "The person killed you and called me.",
+      "The person killed you, and I called him.",
+      "You killed me"
+    ],
+    "true_answer": [
+      "I came and the Indians called the bears.",
+      "The man killed you and called me.",
+      "The man killed you and he called me.",
+      "He killed you."
+    ],
+    "is_error": false
+  },
+  "19": {
+    "id": 12006010200,
+    "task_type": "translation",
+    "eval_type": "multi_all",
+    "llm_answer": [
+      "Someone killed you",
+      "You were killed by someone",
+      "Someone killed someone, and it was you"
+    ],
+    "true_answer": [
+      [
+        "Whom did he kill?",
+        "Who killed him?"
+      ]
+    ],
+    "is_error": false
+  },
+  "20": {
+    "id": 12006010300,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "lakhota ki hokšila kte čha matho ki hipi",
+      "yahi čha yahi lakhota ki wakte",
+      "tuwa matho ki mačho",
+      "wičhaša ki hipi čha wičhaša tuwa kte"
+    ],
+    "true_answer": [
+      "lakhota ki hokšita ki ktepi čha matho ki hi",
+      "yahi ną lakhota ki yakte",
+      "tuwa wačho he",
+      "wičhaša ki hipi čha tuwa wičhakte"
+    ],
+    "is_error": false
+  },
+  "21": {
+    "id": 12006020100,
+    "task_type": "fill_blanks",
+    "eval_type": "single",
+    "llm_answer": [
+      "els bastaixos",
+      "els troleibúsos",
+      "el clòs",
+      "els irisos",
+      "els llaços",
+      "els ònixos",
+      "les pelvis",
+      "els pisos",
+      "el sequaç",
+      "la sequaç",
+      "el tastaollet",
+      "les xeixos"
+    ],
+    "true_answer": [
+      "els bastaixos",
+      "els troleibusos",
+      "la clos",
+      "els iris",
+      "els llaços",
+      "els ònixs",
+      "les pelvis",
+      "els pisos",
+      "sequaç",
+      "sequaç",
+      "el tastaolletes",
+      "les xeixs"
+    ],
+    "is_error": false
+  },
+  "22": {
+    "id": 12006040100,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "your son's money",
+      "thy stool's leg",
+      "thy stool's leg"
+    ],
+    "true_answer": [
+      "your son’s money",
+      "thy stool leg",
+      "thy stool’s leg"
+    ],
+    "is_error": false
+  },
+  "23": {
+    "id": 12006040200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "b'ata wo:i",
+      "bi nakta",
+      "bi aziga mo:ŋi:"
+    ],
+    "true_answer": [
+      "b’ata wo:ni",
+      "bu naktaŋiu",
+      "bi azigaŋi mo:ŋini"
+    ],
+    "is_error": false
+  },
+  "24": {
+    "id": 12006040400,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "My head, my head skin"
+    ],
+    "true_answer": [
+      "my skin",
+      "my skin"
+    ],
+    "is_error": false
+  },
+  "25": {
+    "id": 12007010100,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "Bring 40 pizzas and vermouth, Mark!"
+    ],
+    "true_answer": [
+      "⠠⠃⠗⠊⠝⠛⠀⠼⠙⠚⠀⠏⠊⠵⠵⠁⠎⠀⠁⠝⠙⠀⠧⠑⠗⠍⠕⠥⠞⠓⠂⠀⠠⠍⠁⠗⠅⠖"
+    ],
+    "is_error": false
+  },
+  "26": {
+    "id": 12007020200,
+    "task_type": "fill_blanks",
+    "eval_type": "single",
+    "llm_answer": [
+      "kas asa:sa",
+      "kas enferma:ra",
+      "kas jiła:ka",
+      "kas dea:na",
+      "kas rula’rul",
+      "kas tipoysaka:da",
+      "wulul",
+      "weja",
+      "dekawaj"
+    ],
+    "true_answer": [
+      "kas asa:sa’",
+      "kas ena’ferme:ra",
+      "kas jiłaka’pa",
+      "kas deka:ka’",
+      "kas rula’rul",
+      "kas tipoya’su:da",
+      "wurul",
+      "dewajna",
+      "de:wajna"
+    ],
+    "is_error": false
+  },
+  "27": {
+    "id": 12007030100,
+    "task_type": "match_letters",
+    "eval_type": "single",
+    "llm_answer": [
+      "G",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "A",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O"
+    ],
+    "true_answer": [
+      "D",
+      "E",
+      "M",
+      "N",
+      "B",
+      "G",
+      "K",
+      "F",
+      "C",
+      "L",
+      "H",
+      "A",
+      "J",
+      "O",
+      "I"
+    ],
+    "is_error": false
+  },
+  "28": {
+    "id": 12007040300,
+    "task_type": "text_to_num",
+    "eval_type": "single",
+    "llm_answer": [
+      "16",
+      "9"
+    ],
+    "true_answer": [
+      "111",
+      "17"
+    ],
+    "is_error": false
+  },
+  "29": {
+    "id": 12007040400,
+    "task_type": "num_to_text",
+    "eval_type": "single",
+    "llm_answer": [
+      "fifty eight",
+      "eighty seven"
+    ],
+    "true_answer": [
+      "nif abo tondor abo thonith",
+      "nif thef abo mer an thef abo ithin"
+    ],
+    "is_error": false
+  },
+  "30": {
+    "id": 12007050100,
+    "task_type": "fill_blanks",
+    "eval_type": "single",
+    "llm_answer": [
+      "usta",
+      "delik",
+      "yılan",
+      "sidäär",
+      "biläzük",
+      "üstündä",
+      "minä",
+      "şışkan"
+    ],
+    "true_answer": [
+      "usta",
+      "gözenek",
+      "yılan",
+      "cideşär",
+      "beläzek",
+      "östendä",
+      "men",
+      "yomrı"
+    ],
+    "is_error": false
+  },
+  "31": {
+    "id": 12008010100,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "[ɡsənōxən]",
+      "[tɡəpox]",
+      "[ɡmūdʒin]",
+      "[ēmtoxwatɡ]",
+      "[tʌepldʒ]"
+    ],
+    "true_answer": [
+      "[əksənxōɣon]",
+      "[ətkəbox]",
+      "[gəmūjəmin]",
+      "[emtoɣʷatk]",
+      "[dēbəlc]"
+    ],
+    "is_error": false
+  },
+  "32": {
+    "id": 12008010200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "tpesaten",
+      "mteskam",
+      "alaptak",
+      "glamen"
+    ],
+    "true_answer": [
+      "tp’te’sn",
+      "mtesgm",
+      "alapt’g",
+      "glamen"
+    ],
+    "is_error": false
+  },
+  "33": {
+    "id": 12008030100,
+    "task_type": "match_letters",
+    "eval_type": "single",
+    "llm_answer": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "true_answer": [
+      "H",
+      "A",
+      "C",
+      "I",
+      "B",
+      "D",
+      "F",
+      "J",
+      "G",
+      "E",
+      "K",
+      "R",
+      "P",
+      "N",
+      "O",
+      "M",
+      "S",
+      "Q",
+      "L"
+    ],
+    "is_error": false
+  },
+  "34": {
+    "id": 12008030201,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "Sunday",
+      "church"
+    ],
+    "true_answer": [
+      "banana",
+      "day"
+    ],
+    "is_error": false
+  },
+  "35": {
+    "id": 12008030202,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "wall",
+      "bed"
+    ],
+    "true_answer": [
+      "to poke",
+      "to sleep"
+    ],
+    "is_error": false
+  },
+  "36": {
+    "id": 12008030300,
+    "task_type": "translation",
+    "eval_type": "multi_any",
+    "llm_answer": [
+      "library",
+      "bee"
+    ],
+    "true_answer": [
+      [
+        "swarm of bees",
+        "multitude of bees"
+      ],
+      [
+        "Bible",
+        "holy book"
+      ]
+    ],
+    "is_error": false
+  },
+  "37": {
+    "id": 12008040100,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "above the vine",
+      "like a shadow",
+      "my corn",
+      "with your cacti",
+      "a squash",
+      "just like for the kettles"
+    ],
+    "true_answer": [
+      "right above the vine",
+      "like a shadow",
+      "my corn",
+      "your teeth",
+      "with the squash",
+      "as if for the kettles"
+    ],
+    "is_error": false
+  },
+  "38": {
+    "id": 12008040200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "pokskuyotoya",
+      "mis ʔʌs perol",
+      "kocʌktaʔmdih",
+      "Ŋgom",
+      "kʌmʌŋdaʔmʌsmʌ",
+      "mis kumguk"
+    ],
+    "true_answer": [
+      "pokskukyotoya",
+      "ʔʌs mberolpit",
+      "kocʌkšehtih",
+      "komdaʔm",
+      "kʌmʌŋgʌsmʌtaʔm",
+      "mis ŋgumguy"
+    ],
+    "is_error": false
+  },
+  "39": {
+    "id": 12008050100,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "The wolf saw the shaman",
+      "The polar bear hurt a boy",
+      "The hunter cured",
+      "The teacher shot",
+      "You came",
+      "A hunter cured you"
+    ],
+    "true_answer": [
+      "The wolf saw your shaman.",
+      "Your polar bear hurt a boy.",
+      "Your hunter cured himself.",
+      "You shot the teacher.",
+      "You came.",
+      "You cured a hunter."
+    ],
+    "is_error": false
+  },
+  "40": {
+    "id": 12008050200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "Angatkuq aanniqtanga.",
+      "Ilinniaqtitsijiup inuuhuktunga.",
+      "Amaruq ukiakhaqtanga.",
+      "Qingmivit qukiqsijunga.",
+      "Qingmiup ilinniaqtitsijiit aanniqtanga."
+    ],
+    "true_answer": [
+      "Angatkuup aanniqtaatit.",
+      "Ilinniaqtitsijiup inuuhuktuq takujanga.",
+      "Amaruit ukiakhaqtuq.",
+      "Qingmirmik qukiqsijutit.",
+      "Qingmiit ilinniaqtitsijimik aanniqsijuq."
+    ],
+    "is_error": false
+  },
+  "41": {
+    "id": 12009010100,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "coconut",
+      "3 breadfruits",
+      "6 coconuts",
+      "19 betel nuts"
+    ],
+    "true_answer": [
+      "1 coconut",
+      "12 breadfruits",
+      "20 coconuts",
+      "11 betel nuts"
+    ],
+    "is_error": false
+  },
+  "42": {
+    "id": 12009010200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "o sngu a tgiang",
+      "o sngu a lo ktiëk hori orom a korlotge",
+      "o ngaitegaap a korlotge hori orom a moulang",
+      "o vuo a lo ktiëk hori orom a lomin"
+    ],
+    "true_answer": [
+      "a lo tu a lomin",
+      "o sngu a lo ktiëk hori orom a korlolo",
+      "o ngaitegaap a korlotge hori orom a moulang hori orom a tgiang",
+      "o vuo a mhelom"
+    ],
+    "is_error": false
+  },
+  "43": {
+    "id": 12009020100,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "bàlakélén",
+      "tùbabumóri",
+      "kòrikóri",
+      "báwò",
+      "márajàba",
+      "jílasama",
+      "kɔ̀rɔkarasí",
+      "kàna",
+      "bàsitɛ́mɛ",
+      "nàmátòrokó"
+    ],
+    "true_answer": [
+      "bìlákòró",
+      "tájula",
+      "ߞߏ߬ߙߌ߬ߞߏߙߌ",
+      "ߓߊߥߏ߬",
+      "kɔ̀lɔlɔ́",
+      "támɛnɛ",
+      "wólowolo",
+      "ߟߕߍߙߍ",
+      "ߓߌ߬ߟߊ߬ߞߙߏ",
+      "ߖߡߊ߬ߣߊ߬ߞߍ"
+    ],
+    "is_error": false
+  },
+  "44": {
+    "id": 12009050100,
+    "task_type": "translation",
+    "eval_type": "multi_all",
+    "llm_answer": [
+      "he makes someone leave for you",
+      "someone makes somebody leave for you"
+    ],
+    "true_answer": [
+      [
+        "you make the woman love the carpenter",
+        "you make the carpenter love the woman"
+      ],
+      [
+        "he makes me shout"
+      ],
+      [
+        "you beat him"
+      ],
+      [
+        "I sing the song for the healer"
+      ],
+      [
+        "I want the atole"
+      ],
+      [
+        "he makes you leave something"
+      ]
+    ],
+    "is_error": false
+  },
+  "45": {
+    "id": 12009050200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "nitlachihuia in ātōlli",
+      "tinēchpōtztia in oktli",
+      "kochi in titzēhua",
+      "niknēkuika",
+      "niktēhuetza"
+    ],
+    "true_answer": [
+      "nēchchīhualtia in ātōlli",
+      "tiktēchīhuilia in oktli",
+      "mitzkochītia in tīzītl",
+      "nitlaēhua",
+      "nihuetzi"
+    ],
+    "is_error": false
+  },
+  "46": {
+    "id": 12010010100,
+    "task_type": "fill_blanks",
+    "eval_type": "single",
+    "llm_answer": [
+      "h̜arkirxu, jölkürxu, qal̇qalxu, quroƣurxu, sonḳonxu, amol̇qolxu, emensixu, h̜ömörč̣üxu, čumarȧqarxu, h̜amolƣurxu, ïmankaxu, jemeč̱ixu"
+    ],
+    "true_answer": [
+      "h̜amerki",
+      "jömölkü",
+      "qamal̇qal",
+      "qumoroƣu",
+      "somonḳon",
+      "al̇qola",
+      "ensina",
+      "h̜örč̣üra",
+      "čurȧqara",
+      "h̜alƣula",
+      "ïnkana",
+      "jerč̣ira"
+    ],
+    "is_error": false
+  },
+  "47": {
+    "id": 12010020100,
+    "task_type": "match_letters",
+    "eval_type": "single",
+    "llm_answer": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "true_answer": [
+      "B",
+      "A",
+      "C",
+      "J",
+      "G",
+      "H",
+      "I",
+      "D",
+      "F",
+      "E"
+    ],
+    "is_error": false
+  },
+  "48": {
+    "id": 12010020200,
+    "task_type": "text_to_num",
+    "eval_type": "single",
+    "llm_answer": [
+      "26",
+      "73"
+    ],
+    "true_answer": [
+      "64 + 30 = 94",
+      "7 + 12 = 19"
+    ],
+    "is_error": false
+  },
+  "49": {
+    "id": 12010020300,
+    "task_type": "num_to_text",
+    "eval_type": "single",
+    "llm_answer": [
+      "lueatr nge lue",
+      "ekaatr nge ekengömen",
+      "köniatr nge köniqaihano"
+    ],
+    "true_answer": [
+      "caatr nge caa",
+      "lueatr nge köningömen",
+      "ekaatr nge köni"
+    ],
+    "is_error": false
+  },
+  "50": {
+    "id": 12010050100,
+    "task_type": "fill_blanks",
+    "eval_type": "single",
+    "llm_answer": [
+      "ulm",
+      "stume",
+      "curt",
+      "mon",
+      "furkla",
+      "plumba",
+      "musar",
+      "culant"
+    ],
+    "true_answer": [
+      "uolm",
+      "stomi",
+      "cuort",
+      "muond",
+      "fuorcla",
+      "plumba",
+      "mussar",
+      "culant"
+    ],
+    "is_error": false
+  },
+  "51": {
+    "id": 12010050401,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "uolms",
+      "angul"
+    ],
+    "true_answer": [
+      "uolms",
+      "anguls"
+    ],
+    "is_error": false
+  },
+  "52": {
+    "id": 12010050402,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "uolms",
+      "anguls"
+    ],
+    "true_answer": [
+      "uolms",
+      "anguols"
+    ],
+    "is_error": false
+  },
+  "53": {
+    "id": 12011010100,
+    "task_type": "translation",
+    "eval_type": "multi_all",
+    "llm_answer": [
+      "we bite through it",
+      "I open it",
+      "he begins to open it"
+    ],
+    "true_answer": [
+      [
+        "we chop it through, break it through by tool"
+      ],
+      [
+        "I open, uncover it by hand",
+        "I break it off, tear it off by hand"
+      ],
+      [
+        "he begins laughing"
+      ]
+    ],
+    "is_error": false
+  },
+  "54": {
+    "id": 12011010200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "kewǣpītam",
+      "kekǣskanam",
+      "kewǣpānahkam",
+      "kekǣtohnæm"
+    ],
+    "true_answer": [
+      "newǣpahtan",
+      "kekāwenæq",
+      "tawānæhkæw",
+      "ketōhnæw"
+    ],
+    "is_error": false
+  },
+  "55": {
+    "id": 12011020100,
+    "task_type": "fill_blanks",
+    "eval_type": "single",
+    "llm_answer": [
+      "bø:vɛ",
+      "knɔar",
+      "kvø:a",
+      "lø:ɡur",
+      "plɔava",
+      "skɔi",
+      "tɔiʒur",
+      "trʉui"
+    ],
+    "true_answer": [
+      "[bø:va]",
+      "[kno:ar]",
+      "[kvø:a]",
+      "[lø:vur]",
+      "[plɔava]",
+      "[skɛaji]",
+      "[tɔijur]",
+      "[trʉuwi]"
+    ],
+    "is_error": false
+  },
+  "56": {
+    "id": 12011030100,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "the tall fish",
+      "the short baby-eagle",
+      "the short fish boat"
+    ],
+    "true_answer": [
+      "the woman’s fish",
+      "the short child’s snake",
+      "the short boat"
+    ],
+    "is_error": false
+  },
+  "57": {
+    "id": 12011030300,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "kɔ̀ánjà á nyìmììɛ̌",
+      "kɔ̀ánjà lɔ̀ɔ̀ɛ̌ já",
+      "mùsú jǎŋɛ̌ kàíɛ̌ lɔ̀ɔ̀-kàíɛ̌",
+      "nyìmìì-lèŋɛ̌ lɔ̀ɔ̀ɛ̌"
+    ],
+    "true_answer": [
+      "kɔ̀ánjàɛ̌ á nyìmììɛ̌",
+      "léŋ lɔ̀ɔ̀ɛ̌ já",
+      "kàí jǎŋɛ̌ lɔ̀ɔ̀-mùsù",
+      "nyìmìì-lèŋ lɔ̀ɔ̀ɛ̌"
+    ],
+    "is_error": false
+  },
+  "58": {
+    "id": 12011040100,
+    "task_type": "match_letters",
+    "eval_type": "single",
+    "llm_answer": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R"
+    ],
+    "true_answer": [
+      "O",
+      "D",
+      "A",
+      "G",
+      "C",
+      "H",
+      "M",
+      "I",
+      "R",
+      "F",
+      "P",
+      "B",
+      "K",
+      "Q",
+      "E",
+      "L",
+      "J",
+      "N"
+    ],
+    "is_error": false
+  },
+  "59": {
+    "id": 12011040200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "callah",
+      "tetlah",
+      "acalhuah",
+      "oquichhuah"
+    ],
+    "true_answer": [
+      "calli",
+      "tetl",
+      "ahuah",
+      "oquichtzintli"
+    ],
+    "is_error": false
+  },
+  "60": {
+    "id": 12011040300,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "singer",
+      "singer",
+      "song",
+      "revered singer"
+    ],
+    "true_answer": [
+      "cocoa",
+      "cocoa bean",
+      "cocoa drink",
+      "possessor of cocoa"
+    ],
+    "is_error": false
+  },
+  "61": {
+    "id": 12012010200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "The boy is searching for the father that is always offending the healthy mother-in-law",
+      "The big stone that is always being pushed is searching for the quiet boy",
+      "The little feather is following the strong man that is always making the doctor tired"
+    ],
+    "true_answer": [
+      "The father that is always being searched for is healing the girl.",
+      "The lizard is searching for the stone that is always being pushed.",
+      "The man that is always blaming doctors is following the wallaby"
+    ],
+    "is_error": false
+  },
+  "62": {
+    "id": 12012010300,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "bala bargandu yila baŋgul duŋan buɽan",
+      "bala mugunanɽa baŋgul ɲalŋgaŋgu guniɲu",
+      "bala biŋgun banɟan baŋgun muŋga",
+      "bala bayimbam baŋgul yaɽaŋgu dibanbilmbalŋaymuŋagu guniɲu"
+    ],
+    "true_answer": [
+      "bayi yiriɲɟila baŋgul bargandu wuraŋgu buɽan.",
+      "bala yila baŋgun mugunanɟagu banɟalmuŋagu waɽuman.",
+      "bala muŋga baŋgul midindu ɟagundu ŋaɟin.",
+      "bayi yaɽa dibandimbanaymuŋa baŋgul bayimbambu guniɲu."
+    ],
+    "is_error": false
+  },
+  "63": {
+    "id": 12012020100,
+    "task_type": "text_to_num",
+    "eval_type": "single",
+    "llm_answer": [
+      "45",
+      "65",
+      "92",
+      "105"
+    ],
+    "true_answer": [
+      "56",
+      " 57",
+      "86",
+      "101"
+    ],
+    "is_error": false
+  },
+  "64": {
+    "id": 12012020200,
+    "task_type": "num_to_text",
+    "eval_type": "single",
+    "llm_answer": [
+      "rureponga talu tokapunga telu",
+      "tokapu talu polangipunga yepoko tokapunga telu",
+      "tokapu supu tokapunga telu",
+      "tokapu supu tokapunga telu polangipunga telu",
+      "tokapu yepoko alapunga telu polangipunga telu"
+    ],
+    "true_answer": [
+      "malapunga telu",
+      "tokapu talu supunga talu",
+      "tokapu yepoko",
+      "tokapu talu alapu",
+      "tokapu yepoko tokapunga yepoko"
+    ],
+    "is_error": false
+  },
+  "65": {
+    "id": 12012030100,
+    "task_type": "match_letters",
+    "eval_type": "single",
+    "llm_answer": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M"
+    ],
+    "true_answer": [
+      "M",
+      "M",
+      "A",
+      "C",
+      "G",
+      "E",
+      "J",
+      "K",
+      "F",
+      "D",
+      "L",
+      "B",
+      "H",
+      "I"
+    ],
+    "is_error": false
+  },
+  "66": {
+    "id": 12012030200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "ukitu zaizkit",
+      "hurbildu zait"
+    ],
+    "true_answer": [
+      "ukitu nauzu",
+      "hurbildu zaizkit"
+    ],
+    "is_error": false
+  },
+  "67": {
+    "id": 12012030300,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "I helped him",
+      "they approached us"
+    ],
+    "true_answer": [
+      "I helped him",
+      "we approached you(sg)"
+    ],
+    "is_error": false
+  },
+  "68": {
+    "id": 12012040100,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "You (pl.) ate the coconut.",
+      "You (sg.) struck the sorcerer bag.",
+      "He saw you (pl.)."
+    ],
+    "true_answer": [
+      "You(pl) ate the coconut.",
+      "You (sg.) struck the sorcerer with the bag.",
+      "He saw you (pl.)."
+    ],
+    "is_error": false
+  },
+  "69": {
+    "id": 12012040200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "Enam paa hee Ean bona taba’ani",
+      "Eove paa dao anaa a beiko",
+      "Enaa paa asun bona vuan bona",
+      "A oraoraa paa hee bona iana a visoasi"
+    ],
+    "true_answer": [
+      "Enam paa hee vuan a taba’ani.",
+      "Eove paa dao anaa bona beiko.",
+      "Enaa paa asun e bona.",
+      "A oraoraa paa hee bona visoasi bona iana."
+    ],
+    "is_error": false
+  },
+  "70": {
+    "id": 12012040300,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "Eori paa dao a oraoraa bona a moon",
+      "A visoasi paa asun bona iana bona toraara"
+    ],
+    "true_answer": [
+      "A oraoraa paa dao ori bona moon.",
+      "A toraara paa asun a visoasi bona iana."
+    ],
+    "is_error": false
+  },
+  "71": {
+    "id": 12012050100,
+    "task_type": "match_letters",
+    "eval_type": "single",
+    "llm_answer": [
+      "C",
+      "A",
+      "F",
+      "D",
+      "B",
+      "A",
+      "E"
+    ],
+    "true_answer": [
+      "C",
+      "G",
+      "F",
+      "D",
+      "B",
+      "A",
+      "E"
+    ],
+    "is_error": false
+  },
+  "72": {
+    "id": 12012050200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "glasses",
+      "hole",
+      "very courageous",
+      "a boiling point",
+      "night glasses",
+      "piercing tool"
+    ],
+    "true_answer": [
+      "glass",
+      "hole",
+      "patient",
+      "volcanic rock",
+      "blind",
+      "blind"
+    ],
+    "is_error": false
+  },
+  "73": {
+    "id": 12012050300,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "olo niu",
+      "piri",
+      "pulu",
+      "moafmofa"
+    ],
+    "true_answer": [
+      "kạlkạlu",
+      "‘ol niu",
+      "leav pirpiri",
+      "pulpulu",
+      "rima",
+      "mofa"
+    ],
+    "is_error": false
+  },
+  "74": {
+    "id": 12013010200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "of a person",
+      "another woman",
+      "with a frog",
+      "from a mother"
+    ],
+    "true_answer": [
+      "of a person",
+      "another woman",
+      "with a frog",
+      "of a mother"
+    ],
+    "is_error": false
+  },
+  "75": {
+    "id": 12013010300,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "muyubara-ni",
+      "mugaɽugu",
+      "bimbiː",
+      "maɟuːr-m",
+      "waguːɟagimbal",
+      "ɟuduːlumuɟa-ni",
+      "baɟigal",
+      "waŋaːlgimbal"
+    ],
+    "true_answer": [
+      "muyubaraːn",
+      "mugaɽugu",
+      "bimbi",
+      "maɟuːrmu",
+      "waguːɟagimbal",
+      "ɟuduluni",
+      "baɟiːgal",
+      "waŋalgimbal"
+    ],
+    "is_error": false
+  },
+  "76": {
+    "id": 12013020100,
+    "task_type": "match_letters",
+    "eval_type": "single",
+    "llm_answer": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R"
+    ],
+    "true_answer": [
+      "P",
+      "K",
+      "Q",
+      "J",
+      "F",
+      "D",
+      "C",
+      "A",
+      "I",
+      "M",
+      "R",
+      "E",
+      "B",
+      "L",
+      "G",
+      "H",
+      "O",
+      "N"
+    ],
+    "is_error": false
+  },
+  "77": {
+    "id": 12013020200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "cradle",
+      "nest",
+      "wooden house",
+      "grandchild",
+      "nose",
+      "deer feed",
+      "unknown",
+      "bag",
+      "thunder"
+    ],
+    "true_answer": [
+      "rifle",
+      "rifle case",
+      "nest",
+      "deer",
+      "tip of nose",
+      "food",
+      "wood",
+      "wooden house",
+      "child"
+    ],
+    "is_error": false
+  },
+  "78": {
+    "id": 12013020300,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "cuo joqol",
+      "uoduo",
+      [
+        "johul",
+        "joqonnime"
+      ],
+      "cireme"
+    ],
+    "true_answer": [
+      "cuoncireme",
+      "johunmøŋer",
+      "cohojedewce",
+      "legudoŋoj"
+    ],
+    "is_error": false
+  },
+  "79": {
+    "id": 12013040100,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "The Monkey is seeing the ants' house.",
+      "The demons are returning to the women's mountain."
+    ],
+    "true_answer": [
+      "The Monkey is buying my ants.",
+      "The demons will return to the women's pupil."
+    ],
+    "is_error": false
+  },
+  "80": {
+    "id": 12013040200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "lagahi dofoni murihi kontuhi",
+      "lagahi dakumala we adhiadhini",
+      "lambuhindo molo nododo lambu robhine",
+      "murihino molo dokodoho"
+    ],
+    "true_answer": [
+      "alaalaga namoni we kontuno muri.",
+      "a lagahi dokala we adhiadhini.",
+      "ndokehindo robhinehiku dadumodo kaleihiku.",
+      "molohino ndoke nokodoho."
+    ],
+    "is_error": false
+  },
+  "81": {
+    "id": 12014010100,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "you (sg) are piercing me",
+      "you both will strike me",
+      "because you (sg) will pierce me",
+      "we are piercing him",
+      "because we are striking you (pl)"
+    ],
+    "true_answer": [
+      "you (pl) are piercing me",
+      "we both will strike him",
+      "because you (sg) will pierce us",
+      "we are piercing you (sg)",
+      "because you (pl) are striking us"
+    ],
+    "is_error": false
+  },
+  "82": {
+    "id": 12014010200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "lohobe'ibe",
+      "lenifu'e",
+      "nahatagihe",
+      "nalifutagihe"
+    ],
+    "true_answer": [
+      "noha'ibe",
+      "kifilune",
+      "nolenohotagihe",
+      "filanagihe"
+    ],
+    "is_error": false
+  },
+  "83": {
+    "id": 12014040100,
+    "task_type": "translation",
+    "eval_type": "multi_all",
+    "llm_answer": [
+      "Will this man frighten the thief?",
+      "The girl said that she would not frighten the thief.",
+      "Did the evil girl kill this youth?",
+      "The evil girl said that she would not kill this youth.",
+      "The thief said that he would heal the evil man."
+    ],
+    "true_answer": [
+      [
+        "Did this man frighten the thief? The girl said that he did frighten the thief."
+      ],
+      [
+        "Will the deceived girl kill this youth? The deceived girl said that shethe deceived girl would kill this youth."
+      ],
+      [
+        "This thief said that the child did not heal the man.",
+        "This thief said that the child would not heal the man."
+      ]
+    ],
+    "is_error": false
+  },
+  "84": {
+    "id": 12014040200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "ọ́zụ̀ ẹ̀dẹ̀í kọ́filọ́mụ̀  ànò à",
+      "Àmọ̀  ànò wèí ga òkÌ ọ́zụ̀ ẹ̀dẹ̀í kọ́filọ́mụ̀ ànò",
+      "àvùràmù ọ́zụ̀ ànò wuese edèì à",
+      "àvùràmù ọ́zụ̀ wèí ga Ó  wuese edèì"
+    ],
+    "true_answer": [
+      "okàa kị́nonò ạmodhyòmú kofilomù ânò à? ạmò wei ga ị́ kịnono ạmodhyòmú kofilomù ânò.",
+      "ạvùràmú nụamù ậnò nwạsese edèì à? ạvùràmú nụamù ậnò wei ga òkí nwạsese edèì."
+    ],
+    "is_error": false
+  },
+  "85": {
+    "id": 12014050100,
+    "task_type": "match_letters",
+    "eval_type": "single",
+    "llm_answer": [
+      "H",
+      "I",
+      "P",
+      "J",
+      "M",
+      "F",
+      "P",
+      "K",
+      "Q",
+      "O",
+      "A",
+      "N",
+      "N",
+      "L",
+      "E",
+      "E",
+      "G"
+    ],
+    "true_answer": [
+      "Q",
+      "O",
+      "P",
+      "D",
+      "C",
+      "M",
+      "J",
+      "H",
+      "B",
+      "K",
+      "G",
+      "F",
+      "N",
+      "I",
+      "A",
+      "E",
+      "L"
+    ],
+    "is_error": false
+  },
+  "86": {
+    "id": 12014050200,
+    "task_type": "translation",
+    "eval_type": "multi_any",
+    "llm_answer": [
+      "good field",
+      "to be dying",
+      "liver",
+      "tip of the tongue"
+    ],
+    "true_answer": [
+      [
+        "hair",
+        "hair (on the head)"
+      ],
+      [
+        "hole"
+      ],
+      [
+        "snake's tongue"
+      ],
+      [
+        "tongue"
+      ]
+    ],
+    "is_error": false
+  },
+  "87": {
+    "id": 12014050300,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "ʔáá",
+      [
+        "ʔáá náng nú kò",
+        "ʔáá sèè"
+      ],
+      "dáng gòk"
+    ],
+    "true_answer": [
+      "sèè",
+      "zù wí",
+      "dáng sèè",
+      "zòk wí"
+    ],
+    "is_error": false
+  },
+  "88": {
+    "id": 12015010100,
+    "task_type": "text_to_num",
+    "eval_type": "single",
+    "llm_answer": [
+      "thirteen",
+      "fourteen",
+      "fifteen",
+      "sixteen"
+    ],
+    "true_answer": [
+      "1296",
+      "432",
+      "400",
+      "8000"
+    ],
+    "is_error": false
+  },
+  "89": {
+    "id": 12015010200,
+    "task_type": "num_to_text",
+    "eval_type": "single",
+    "llm_answer": [
+      "42",
+      "494"
+    ],
+    "true_answer": [
+      "öm-pöhualli-om-öme",
+      "cen-tzontli-on-näuh-pöhualli-om-mahtlactli-on-nähui"
+    ],
+    "is_error": false
+  },
+  "90": {
+    "id": 12015010300,
+    "task_type": "num_to_text",
+    "eval_type": "single",
+    "llm_answer": [
+      "ngámbi",
+      "tarumba"
+    ],
+    "true_answer": [
+      "fete nimbo ngámbi",
+      "yànparo tarumba yenówe fete asàr tàxwo tambaroy"
+    ],
+    "is_error": false
+  },
+  "91": {
+    "id": 12015020100,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "to bite",
+      "is able to",
+      "is pretending",
+      "to be able to burn",
+      "is speaking",
+      "is flying"
+    ],
+    "true_answer": [
+      "to bite",
+      "(he/she) is able to sew",
+      "(he/she) is pretending to sew",
+      "to be able to burn",
+      "(he/she) is speaking",
+      "(he/she) is flying"
+    ],
+    "is_error": false
+  },
+  "92": {
+    "id": 12015020200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "if (he/she) is able to slide",
+      "he/she really isn’t eating",
+      "he/she really was flying",
+      "they were eating",
+      "if (they) are trembling"
+    ],
+    "true_answer": [
+      "if (he/she) is able to slide",
+      "(they) aren’t pretending to eat",
+      "(he/she) was able to fly",
+      "(he/she) was eating",
+      "if (he/she) really is trembling"
+    ],
+    "is_error": false
+  },
+  "93": {
+    "id": 12015020300,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "mede",
+      "mebə́q̇afe",
+      "des",
+      "šxə́q̇əm",
+      "gʷəš’əʔexeme",
+      "meʒeq̇e"
+    ],
+    "true_answer": [
+      "mádexe",
+      "mebəbə́fexe",
+      "sə́pet",
+      "šxéfq̇əm",
+      "gʷəš’ə́ʔexeme",
+      "meʒáq̇exe"
+    ],
+    "is_error": false
+  },
+  "94": {
+    "id": 12015040100,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "She will find the old woman",
+      "He left me",
+      "The dog without a stick",
+      "I stole the girl",
+      "She/He/It struck me",
+      "The old man with a spear"
+    ],
+    "true_answer": [
+      "The old woman will find you (sg.).",
+      "He left you (sg.).",
+      "The dog doesn’t have a stick.",
+      "You (sg.) stole the girl.",
+      "You (sg.) struck me.",
+      "She jumped with the spear."
+    ],
+    "is_error": false
+  },
+  "95": {
+    "id": 12015040200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "Yagujba ngina",
+      "Ngunybulugi gulugba",
+      "Juwa gu gijilulu bungmanya",
+      "Ngirra gu ngarlujba",
+      "Alanga ngajbi nginya"
+    ],
+    "true_answer": [
+      "Yagujba nyungu.",
+      "Gulugbi ga ngunybulugi.",
+      "Juwa gu bardba gijilulunguji.",
+      "Ngirrajba gunu janji.",
+      "Ngajbi ngiyinya alangani."
+    ],
+    "is_error": false
+  },
+  "96": {
+    "id": 12016030100,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "The thief will strike the donkey.",
+      "I am repairing the doors for the camels.",
+      "The donkey found the owner.",
+      "The owner gave the camels to the thief.",
+      "I will give the chicken to the donkey."
+    ],
+    "true_answer": [
+      "The thieves are striking us.",
+      "I repaired the door for the neighbour.",
+      "The donkey found the owners.",
+      "The owners gave us the camel.",
+      "I will buy the chicken."
+    ],
+    "is_error": false
+  },
+  "97": {
+    "id": 12016030200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "kamiːg ajaːnirri kadeːg ticcirsu",
+      "jahalgi wal aygi baːbiːg eldersu",
+      "man ar hanuːg bijomri",
+      "kadeːcciːg magaski hanuːg bijomri",
+      "baːbiːg darbadki sarkaːyi eldeːnsu"
+    ],
+    "true_answer": [
+      "kanarriːcci tirtki beyyeːg atirra.",
+      "jahal argi walgi jaːndeːccirsu.",
+      "ar mangi bimaːgru.",
+      "tirti magasiːg jomirsa.",
+      "wali sarkaːygi darbadiːg eltirsa."
+    ],
+    "is_error": false
+  },
+  "98": {
+    "id": 12016040100,
+    "task_type": "match_letters",
+    "eval_type": "single",
+    "llm_answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "true_answer": [
+      "c",
+      "g",
+      "j",
+      "i",
+      "a",
+      "n",
+      "d",
+      "o",
+      "h",
+      "l",
+      "m",
+      "k",
+      "b",
+      "e",
+      "f"
+    ],
+    "is_error": false
+  },
+  "99": {
+    "id": 12016040200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "I have",
+      "to",
+      "done"
+    ],
+    "true_answer": [
+      "canoe",
+      "water",
+      "to see"
+    ],
+    "is_error": false
+  },
+  "100": {
+    "id": 12016040300,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "ni’buna vaala",
+      "laavuga",
+      "klawun"
+    ],
+    "true_answer": [
+      "bâk",
+      "laavuga",
+      "nya",
+      "walini’ba"
+    ],
+    "is_error": false
+  },
+  "101": {
+    "id": 12016050100,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "is it my house?",
+      "in your field too",
+      "in his field too"
+    ],
+    "true_answer": [
+      "is it in my house?",
+      "his field too",
+      "through the field too"
+    ],
+    "is_error": false
+  },
+  "102": {
+    "id": 12016050200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "qaqast\"a",
+      "chushma in",
+      "chushma insa",
+      "chushmat\"sa",
+      "aq\"nat\"xi",
+      "utnhat\"xi"
+    ],
+    "true_answer": [
+      "qaqsa",
+      "chushumna",
+      "chushmanpsa",
+      "chushumt”psa",
+      "aq”it”txi",
+      "utatxi"
+    ],
+    "is_error": false
+  },
+  "103": {
+    "id": 12017010100,
+    "task_type": "text_to_num",
+    "eval_type": "single",
+    "llm_answer": [
+      "To solve this problem, we need to assign numerical values to the variables in the given equalities. We can start by analyzing the equalities and looking for any patterns or relationships that can help us determine the values of the variables.",
+      "From equality (4), ʃāātàt^{gwīnìŋ} = ʃāātàt, we can see that ʃāātàt must be equal to 1 or gwīnìŋ must be equal to 1, since any number raised to the power of 1 is equal to itself.",
+      "If ʃāātàt is equal to 1, then from equality (2), tàt^{nààs} = bākūrū bītīīmìn ná vɛ̀ ʃāātàt, we have tàt^{nààs} = bākūrū bītīīmìn ná vɛ̀ 1. This implies that tàt must be equal to bākūrū bītīīmìn ná vɛ̀ 1, since any number raised to the power of 1 is equal to itself.",
+      "However, if gwīnìŋ is equal to 1, then from equality (3), tàāmà^2 + ʃāātàt + gwīnìŋ = bākūrū bīnāās ná vɛ̀ ʃāāgwīnìŋ, we have tàāmà^2 + ʃāātàt + 1 = bākūrū bīnāās ná vɛ̀ ʃāā. This implies that tàāmà^2 + ʃāātàt must be equal to bākūrū bīnāās ná vɛ̀ ʃāā - 1.",
+      "From equality (6), bà^{tùŋūn} = bākūrū bībā ná vɛ̀ rwīīt, we can see that bà must be equal to bākūrū bībā ná vɛ̀ rwīīt, since any number raised to the power of tùŋūn is equal to itself.",
+      "Now, let's analyze equality (9), kūrū ná vɛ̀ nààs + kūrū ná vɛ̀ ʃāātàt = kūrū ná vɛ̀ tìīmìn + bà + kūrū ná vɛ̀ tùŋūn. We can rewrite this equality as kūrū (nààs + ʃāātàt) = kūrū (tìīmìn + bà + tùŋūn). Since kūrū is not equal to 0, we can divide both sides of the equality by kūrū to get nààs + ʃāātàt = tìīmìn + bà + tùŋūn.",
+      "From equality (1), tùŋūn^2 + tàt + nààs = bākūrū bībā ná vɛ̀ rwīīt, we can substitute nààs = tìīmìn + bà + tùŋūn - ʃāātàt into the equality to get tùŋūn^2 + tàt + tìīmìn + bà + tùŋūn - ʃāātàt = bākūrū bībā ná vɛ̀ rwīīt.",
+      "Now, let's try to find the values of the variables by trial and error. We can start by assigning a value to tùŋūn. Let's assume that tùŋūn is equal to 2.",
+      "Substituting tùŋūn = 2 into equality (1), we get 2^2 + tàt + nààs = bākūrū bībā ná vɛ̀ rwīīt, which simplifies to 4 + tàt + nààs = bākūrū bībā ná vɛ̀ rwīīt.",
+      "Substituting tùŋūn = 2 into equality (5), rwīīt^2 + bà + tùŋūn = bākūrū bītūŋūn ná vɛ̀ ʃāāgwīnìŋ, we get rwīīt^2 + bà + 2 = bākūrū bītūŋūn ná vɛ̀ ʃāāgwīnìŋ.",
+      "Substituting tùŋūn = 2 into equality (8), nààs^{tàt} = bākūrū bītūŋūn ná vɛ̀ nààs, we get nààs^{tàt} = bākūrū bī2 ná vɛ̀ nààs.",
+      "Now, let's try to find the values of the variables by trial and error. We can start by assigning a value to tàt. Let's assume that tàt is equal to 3.",
+      "Substituting tàt = 3 into equality (2), tàt^{nààs} = bākūrū bītīīmìn ná vɛ̀ ʃāātàt, we get 3^{nààs} = bākūrū bītīīmìn ná vɛ̀ ʃāātàt.",
+      "Substituting tàt = 3 into equality (7), ʃāātàt^2 + nààs + tàt = bākūrū bītāāmà ná vɛ̀ nààs, we get ʃāātàt^2 + nààs + 3 = bākūrū bītāāmà ná vɛ̀ nààs.",
+      "Now, let's try to find the values of the variables by trial and error. We can start by assigning a value to nààs. Let's assume that nààs is equal to 4.",
+      "Substituting nààs = 4 into equality (2), tàt^{nààs} = bākūrū bītīīmìn ná vɛ̀ ʃāātàt, we get 3^{4} = bākūrū bītīīmìn ná vɛ̀ ʃāātàt, which simplifies to 81 = bākūrū bītīīmìn ná vɛ̀ ʃāātàt.",
+      "Substituting nààs = 4 into equality (7), ʃāātàt^2 + nààs + tàt = bākūrū bītāāmà ná vɛ̀ nààs, we get ʃāātàt^2 + 4 + 3 = bākūrū bītāāmà ná vɛ̀ 4.",
+      "Now, let's try to find the values of the variables by trial and error. We can start by assigning a value to ʃāātàt. Let's assume that ʃāātàt is equal to 1.",
+      "Substituting ʃāātàt = 1 into equality (4), ʃāātàt^{gwīnìŋ} = ʃāātàt, we get 1^{gwīnìŋ} = 1, which simplifies to 1 = 1.",
+      "Substituting ʃāātàt = 1 into equality (7), ʃāātàt^2 + nààs + tàt = bākūrū bītāāmà ná vɛ̀ nààs, we get 1^2 + 4 + 3 = bākūrū bītāāmà ná vɛ̀ 4, which simplifies to 8 = bākūrū bītāāmà ná vɛ̀ 4.",
+      "Now, let's try to find the values of the variables by trial and error. We can start by assigning a value to gwīnìŋ. Let's assume that gwīnìŋ is equal to 1.",
+      "Substituting gwīnìŋ = 1 into equality (3), tàāmà^2 + ʃāātàt + gwīnìŋ = bākūrū bīnāās ná vɛ̀ ʃāāgwīnìŋ, we get tàāmà^2 + 1 + 1 = bākūrū bīnāās ná vɛ̀ ʃāā.",
+      "Substituting gwīnìŋ = 1 into equality (5), rwīīt^2 + bà + tùŋūn = bākūrū bītūŋūn ná vɛ̀ ʃāāgwīnìŋ, we get rwīīt^2 + bà + 2 = bākūrū bī2 ná vɛ̀ ʃāā.",
+      "Now, let's try to find the values of the variables by trial and error. We can start by assigning a value to tàāmà. Let's assume that tàāmà is equal to 5.",
+      "Substituting tàāmà = 5 into equality (3), tàāmà^2 + ʃāātàt + gwīnìŋ = bākūrū bīnāās ná vɛ̀ ʃāāgwīnìŋ, we get 5^2 + 1 + 1 = bākūrū bī5 ná vɛ̀ ʃāā, which simplifies to 27 = bākūrū bī5 ná vɛ̀ ʃāā.",
+      "Substituting tàāmà = 5 into equality (7), ʃāātàt^2 + nààs + tàt = bākūrū bītāāmà ná vɛ̀ nààs, we get 1^2 + 4 + 3 = bākūrū bī5 ná vɛ̀ 4, which simplifies to 8 = bākūrū bī5 ná vɛ̀ 4.",
+      "Now, let's try to find the values of the variables by trial and error. We can start by assigning a value to bākūrū. Let's assume that bākūrū is equal to 10.",
+      "Substituting bākūrū = 10 into equality (1), tùŋūn^2 + tàt + nààs = bākūrū bībā ná vɛ̀ rwīīt, we get 2^2 + 3 + 4 = 10 bībā ná vɛ̀ rwīīt, which simplifies to 13 = 10 bībā ná vɛ̀ rwīīt.",
+      "Substituting bākūrū = 10 into equality (3), tàāmà^2 + ʃāātàt + gwīnìŋ = bākūrū bīnāās ná vɛ̀ ʃāāgwīnìŋ, we get 5^2 + 1 + 1 = 10 bī5 ná vɛ̀ ʃāā, which simplifies to 27 = 10 bī5 ná vɛ̀ ʃāā.",
+      "Now, let's try to find the values of the variables by trial and error. We can start by assigning a value to bī. Let's assume that bī is equal to 2.",
+      "Substituting bī = 2 into equality (1), tùŋūn^2 + tàt + nààs = bākūrū bībā ná vɛ̀ rwīīt, we get 2^2 + 3 + 4 = 10 * 2 bā ná vɛ̀ rwīīt, which simplifies to 13 = 20 bā ná vɛ̀ rwīīt.",
+      "Substituting bī = 2 into equality (3), tàāmà^2 + ʃāātàt + gwīnìŋ = bākūrū bīnāās ná vɛ̀ ʃāāgwīnìŋ, we get 5^2 + 1 + 1 = 10 * 2 * 5 ná vɛ̀ ʃāā, which simplifies to 27 = 100 ná vɛ̀ ʃāā.",
+      "Now, let's try to find the values of the variables by trial and error. We can start by assigning a value to bā. Let's assume that bā is equal to 1.",
+      "Substituting bā = 1 into equality (1), tùŋūn^2 + tàt + nààs = bākūrū bībā ná vɛ̀ rwīīt, we get 2^2 + 3 + 4 = 10 * 2 * 1 ná vɛ̀ rwīīt, which simplifies to 13 = 20 ná vɛ̀ rwīīt.",
+      "Substituting bā = 1 into equality (6), bà^{tùŋūn} = bākūrū bībā ná vɛ̀ rwīīt, we get 1^{2} = 10 * 2 * 1 ná vɛ̀ rwīīt, which simplifies to 1 = 20 ná vɛ̀ rwīīt.",
+      "Now, let's try to find the values of the variables by trial and error. We can start by assigning a value to rwīīt. Let's assume that rwīīt is equal to 3.",
+      "Substituting rwīīt = 3 into equality (1), tùŋūn^2 + tàt + nààs = bākūrū bībā ná vɛ̀ rwīīt, we get 2^2 + 3 + 4 = 20 ná vɛ̀ 3, which simplifies to 13 = 20 / 3.",
+      "Substituting rwīīt = 3 into equality (5), rwīīt^2 + bà + tùŋūn = bākūrū bītūŋūn ná vɛ̀ ʃāāgwīnìŋ, we get 3^2 + 1 + 2 = 10 * 2 * 2 ná vɛ̀ ʃāā, which simplifies to 12 = 40 ná vɛ̀ ʃāā.",
+      "Now, let's try to find the values of the variables by trial and error. We can start by assigning a value to ná. Let's assume that ná is equal to 4.",
+      "Substituting ná = 4 into equality (8), nààs^{tàt} = bākūrū bītūŋūn ná vɛ̀ nààs, we get 4^{3} = 10 * 2 * 2 ná vɛ̀ 4, which simplifies to 64 = 40 ná vɛ̀ 4.",
+      "Substituting ná = 4 into equality (9), kūrū ná vɛ̀ nààs + kūrū ná vɛ̀ ʃāātàt = kūrū ná vɛ̀ tìīmìn + bà + kūrū ná vɛ̀ tùŋūn, we get kūrū * 4 + kūrū * 1 = kūrū * tìīmìn + 1 + kūrū * 2.",
+      "Now, let's try to find the values of the variables by trial and error. We can start by assigning a value to kūrū. Let's assume that kūrū is equal to 5.",
+      "Substituting kūrū = 5 into equality (9), kūrū ná vɛ̀ nààs + kūrū ná vɛ̀ ʃāātàt = kūrū ná vɛ̀ tìīmìn + bà + kūrū ná vɛ̀ tùŋūn, we get 5 * 4 + 5 * 1 = 5 * tìīmìn + 1 + 5 * 2.",
+      "Simplifying the equation, we get 20 + 5 = 5 * tìīmìn + 1 + 10, which further simplifies to 25 = 5 * tìīmìn + 11.",
+      "Subtracting 11 from both sides, we get 14 = 5 * tìīmìn.",
+      "Dividing both sides by 5, we get tìīmìn = 14 / 5, which simplifies to tìīmìn = 2.8.",
+      "Since tìīmìn must be an integer, we can try to find the values of the variables by trial and error. We can start by assigning a value to tìīmìn. Let's assume that tìīmìn is equal to 3.",
+      "Substituting tìīmìn = 3 into equality (9), kūrū ná vɛ̀ nààs + kūrū ná vɛ̀ ʃāātàt = kūrū ná vɛ̀ tìīmìn + bà + kūrū ná vɛ̀ tùŋūn, we get k"
+    ],
+    "true_answer": [
+      "5^2 + 3 + 4 = 32",
+      "3^4 = 81",
+      "7^2 + 9 + 1 = 59",
+      "9^1 = 9",
+      "8^2 + 2 + 5 = 71",
+      "2^5 = 32",
+      "9^2 + 4 + 3 = 88",
+      "4^3 = 64",
+      "16 + 21 = 18 + 2 + 17"
+    ],
+    "is_error": false
+  },
+  "104": {
+    "id": 12017010200,
+    "task_type": "text_to_num",
+    "eval_type": "single",
+    "llm_answer": [
+      "300",
+      "5",
+      "1"
+    ],
+    "true_answer": [
+      "36",
+      "11",
+      "12",
+      "108 − 3 − 13 = 92",
+      "49 − 14 − 15 = 20"
+    ],
+    "is_error": false
+  },
+  "105": {
+    "id": 12017010300,
+    "task_type": "text_to_num",
+    "eval_type": "single",
+    "llm_answer": [
+      "bā",
+      "bītīī",
+      "bīnāāsī",
+      "bākūrū"
+    ],
+    "true_answer": [
+      "tìīmìn",
+      "kūrū ná vɛ̀ ʃāābà",
+      "bākūrū bīrwīīt ná gwɛ̄ gwīnìŋ",
+      "bākūrū ʃāābībā"
+    ],
+    "is_error": false
+  },
+  "106": {
+    "id": 12017020100,
+    "task_type": "match_letters",
+    "eval_type": "single",
+    "llm_answer": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q"
+    ],
+    "true_answer": [
+      "e",
+      "p",
+      "o",
+      "d",
+      "b",
+      "i",
+      "j",
+      "a",
+      "m",
+      "h",
+      "c",
+      "k",
+      "q",
+      "f",
+      "n",
+      "l",
+      "g"
+    ],
+    "is_error": false
+  },
+  "107": {
+    "id": 12017020200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "our noses",
+      "your (pl.) mother’s hand"
+    ],
+    "true_answer": [
+      "your (sg.) nose",
+      "one’s own mother’s tree"
+    ],
+    "is_error": false
+  },
+  "108": {
+    "id": 12017020300,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "ekuda",
+      "tefe",
+      "maama tama",
+      "tama abang",
+      "dekafi",
+      "abang falepak hawei"
+    ],
+    "true_answer": [
+      "fe",
+      "rilui",
+      "eya hemaama",
+      "nemaama hapong",
+      "dawei",
+      "netama"
+    ],
+    "is_error": false
+  },
+  "109": {
+    "id": 12017030100,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "My sorcerer saw the stars",
+      "The sky has stars",
+      "I danced",
+      "My husband saw the banana in Luanda"
+    ],
+    "true_answer": [
+      "Did the sorcerer see the stars?",
+      "There are stars in the sky.",
+      "I danced.",
+      "Did the man see the bananas in Luanda?"
+    ],
+    "is_error": false
+  },
+  "110": {
+    "id": 12017030200,
+    "task_type": "translation",
+    "eval_type": "multi_all",
+    "llm_answer": [
+      "Ŋgdjáʃíká",
+      "àlóʒí ásáŋgá dìkámbá nì mùkìtándà",
+      "djálá ŋgámónà mùdìkúŋgù",
+      "múlóʒí mwálà mùlwándà"
+    ],
+    "true_answer": [
+      [
+        "ŋgáʃíká"
+      ],
+      [
+        "mútú mwásáŋgá múlóʒì nì dìkámbà mùkìtándà"
+      ],
+      [
+        "djálá djámí djámónà dìkúŋgù"
+      ],
+      [
+        "mùlwándà mwálà àlóʒì",
+        "àlóʒí álà mùlwándà"
+      ]
+    ],
+    "is_error": false
+  },
+  "111": {
+    "id": 12017050100,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "two groups of villages",
+      "dual gatherings of populated areas"
+    ],
+    "true_answer": [
+      "big group of villages"
+    ],
+    "is_error": false
+  },
+  "112": {
+    "id": 12017050200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "spirit or soul",
+      "global location",
+      "many spirits",
+      "watchful place",
+      "heat or fire",
+      "group of white men",
+      "two vines"
+    ],
+    "true_answer": [
+      "man",
+      "big branch",
+      "many spirits",
+      "eyes",
+      "place",
+      "group of white men",
+      "two big vines"
+    ],
+    "is_error": false
+  },
+  "113": {
+    "id": 12017050300,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "(['lualeng', 'speculative time division'],)"
+    ],
+    "true_answer": [
+      "leveve",
+      "leventaamang",
+      "laxampanga",
+      "luvuttubuno",
+      "luxonaleng",
+      "lengkonuna",
+      "lempatkonuna"
+    ],
+    "is_error": false
+  },
+  "114": {
+    "id": 12018020100,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "Are you sleeping?",
+      "Did he see us?",
+      "Do they know you?",
+      "Do we beat them?",
+      "Do we know you?",
+      "Do we go?"
+    ],
+    "true_answer": [
+      "Do you(sg) sleep?",
+      "Did he see us?",
+      "Do they know you(pl)?",
+      "Do we beat them?",
+      "Did we know you(sg)?",
+      "Did we go?"
+    ],
+    "is_error": false
+  },
+  "115": {
+    "id": 12018020200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "ŋabə nɤ lan tʰu ne",
+      "tarum ŋa lapkʰi tɤʔ ne",
+      "ati nɤ cʰam ki ne",
+      "nuʔrum ʒip tuʔ ne"
+    ],
+    "true_answer": [
+      "ŋabə nɤ lan tɤʔ ne",
+      "tarum kəmə ŋa lapkʰi tʰɤ ne",
+      "ati kəmə nɤ cʰam ru ne",
+      "nuʔrum ʒip kan ne"
+    ],
+    "is_error": false
+  },
+  "116": {
+    "id": 12018030100,
+    "task_type": "fill_blanks",
+    "eval_type": "single",
+    "llm_answer": [
+      "mbîhe",
+      "îmam",
+      "yênome",
+      "ndûye",
+      "ngásaxom",
+      "njérere",
+      "ndôkoe",
+      "noínjoaxe",
+      "vanénjoe",
+      "mómindi",
+      "ínzi",
+      "íniku",
+      "nîwom",
+      "ánzarane"
+    ],
+    "true_answer": [
+      "pîhe",
+      "mbêyo",
+      "yîno",
+      "ênom",
+      "késaxo",
+      "xíriri",
+      "teôko",
+      "neíxoa",
+      "venéxo",
+      "mémiti",
+      "íhikexovoku",
+      "ônju",
+      "nêwom",
+      "yáharana"
+    ],
+    "is_error": false
+  },
+  "117": {
+    "id": 12018030202,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "látnana",
+      "kápana"
+    ],
+    "true_answer": [
+      "lándana",
+      "ngápana"
+    ],
+    "is_error": false
+  },
+  "118": {
+    "id": 12018040200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "2 betel nuts",
+      "4 eggs",
+      "6 sugar canes",
+      "20 sheets of sago bark",
+      "13 sheets of sago bark"
+    ],
+    "true_answer": [
+      "3 betel nuts",
+      "1 egg",
+      "5 sugar canes",
+      "5 sheets of sago bark",
+      "12 sheets of sago bark"
+    ],
+    "is_error": false
+  },
+  "119": {
+    "id": 12018040300,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "wiwis biabys bøbys",
+      "biogu nybat biabys juhurubys",
+      "biogu biogu atut atub juhurubys",
+      "araman atugas atug baigas"
+    ],
+    "true_answer": [
+      "biabys atubys atub bøbys",
+      "biogu nybat biabys atub juhurubys",
+      "biogu atugu biogu juhurubys",
+      "araman atug baigas"
+    ],
+    "is_error": false
+  },
+  "120": {
+    "id": 12019010100,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "He takes the bread and eats it.",
+      "They go away and go.",
+      "You(sg) hear the pig and get up.",
+      "We will hear the dog and they will get up.",
+      "She saw the fish and I came to the man.",
+      "I drank the water and saw the fish."
+    ],
+    "true_answer": [
+      "She took the bread and ate it.",
+      "She comes and we go away.",
+      "They sing and she hears.",
+      "They will hear the dog and will get up.",
+      "I will see the fish and you(sg) will see theman.",
+      "He sees the water and I drink it."
+    ],
+    "is_error": false
+  },
+  "121": {
+    "id": 12019010200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "Wenenub yeederenib",
+      "Awon baan ambib wedmen",
+      "Ambib oka awon wedmoona anona wengambaraneen",
+      "Wingke om bene Wingkeewa"
+    ],
+    "true_answer": [
+      "Wananuuwa mananiib.",
+      "Awon biina oon been",
+      "Oka ambiwa wedmene anon ye weng wengamboroon.",
+      "Om aneneb wingkeeb."
+    ],
+    "is_error": false
+  },
+  "122": {
+    "id": 12019020100,
+    "task_type": "match_letters",
+    "eval_type": "single",
+    "llm_answer": [
+      "A",
+      "C",
+      "E",
+      "H",
+      "K",
+      "N",
+      "O",
+      "P",
+      "R"
+    ],
+    "true_answer": [
+      "G",
+      "M",
+      "D",
+      "A",
+      "H",
+      "K",
+      "N",
+      "I",
+      "F",
+      "C",
+      "L",
+      "P",
+      "O",
+      "E",
+      "J",
+      "B",
+      "R",
+      "Q"
+    ],
+    "is_error": false
+  },
+  "123": {
+    "id": 12019020200,
+    "task_type": "match_letters",
+    "eval_type": "single",
+    "llm_answer": [
+      "A",
+      "C",
+      "D",
+      "K",
+      "J",
+      "W",
+      "M"
+    ],
+    "true_answer": [
+      "V",
+      "W",
+      "X",
+      "T",
+      "U",
+      "Y",
+      "S"
+    ],
+    "is_error": false
+  },
+  "124": {
+    "id": 12019020300,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "black",
+      "black bear",
+      "brown shoe",
+      "red shoe"
+    ],
+    "true_answer": [
+      "grass",
+      "black ball",
+      "red dog",
+      "reddish-brown dog"
+    ],
+    "is_error": false
+  },
+  "125": {
+    "id": 12019020400,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "loʼogey slekwoh",
+      "muencharʼ pyaapʼ",
+      "sʼerkterʼery chʼeeshah",
+      "pekoyarʼ tepoo"
+    ],
+    "true_answer": [
+      "luuehlson’ puuek",
+      "muenchey no’oy",
+      "tegee’n rohkuen",
+      "lo’ogar’ tepoo"
+    ],
+    "is_error": false
+  },
+  "126": {
+    "id": 12019040100,
+    "task_type": "fill_blanks",
+    "eval_type": "single",
+    "llm_answer": [
+      "ɛtɛlɛŋa",
+      "ɛtɛlɛŋa",
+      "jajaga",
+      "jajaga",
+      "gasgasírana",
+      "gasgasírana",
+      "daradaromota",
+      "daramdaramota",
+      "pɔwpɔwna",
+      "pɔwpɔwna",
+      "ɛrtɛrtɔpa",
+      "ɛrtɛrtɔpa",
+      "dabudabuka",
+      "dabudabuka",
+      "ŋuŋuŋim",
+      "ŋuŋuŋim",
+      "igigɔ́ŋ",
+      "igigɔ́ŋ"
+    ],
+    "true_answer": [
+      "ɛtaŋleŋa",
+      "ɛtaleleŋa",
+      "jagjaga",
+      "jajaga",
+      "garsírana",
+      "gasirasírana",
+      "daratmota",
+      "daramotamota",
+      "pɔwpɔwna",
+      "pɔwpɔwna",
+      "ɛrtɔptɔpa",
+      "ɛrtɔpatɔpa",
+      "dakbuka",
+      "dabubuka",
+      "ŋuŋuŋim",
+      "ŋuŋuŋim",
+      "iŋgɔ́ŋ",
+      "igɔ́ŋgɔŋ"
+    ],
+    "is_error": false
+  },
+  "127": {
+    "id": 12019050100,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "On Bvusɔw, the day after tomorrow",
+      "I will steal the yam today",
+      "He saw us on Bvumbon",
+      "We will help at the market on Bvuzhi"
+    ],
+    "true_answer": [
+      "Bvusɔw is the day after tomorrow.",
+      "Today, I will see the yam.",
+      "On Bvumbon, he saw us.",
+      "On Bvuzhiden, we will come to the market."
+    ],
+    "is_error": false
+  },
+  "128": {
+    "id": 12019050300,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "me ncí nǔ yúː dìɛ̀msɛ̌n bvúsɔ̀w",
+      "cɔ̌ŋ nú bóy géː cɔ́ŋ kèŋkfǔ lé",
+      "me wɔ̀ tɔ̀ nɔ̂ː mutù bvûŋka᷆ːde᷆n",
+      "kwɔ᷆ːn mbɛ̂ː yo᷅ dìɛ̀msɛ̌n",
+      "dìɛ̀msɛ̌n mbɛ̂ː wvù wɔ̀ lé"
+    ],
+    "true_answer": [
+      "me ncí nɔ̂ː nfı᷅ dìɛ̀msɛ̌n bvúsɔ̀w.",
+      "cɔ̌ŋ nɔ̂ː cɔ᷅ŋ kèŋkfǔ.",
+      "me nú nyúː nyów mutù bvûŋka᷆ːde᷆n.",
+      "kwɔ᷆ːn nǔ géː yó dìɛ̀msɛ̌n ɛ̀bɛ̀n.",
+      "dìɛ̀msɛ̌n bɛ̂ː yɛ᷅n wɔ̀ lě ɛ̀bɛ̀n."
+    ],
+    "is_error": false
+  },
+  "129": {
+    "id": 12021010100,
+    "task_type": "text_to_num",
+    "eval_type": "single",
+    "llm_answer": [
+      "30",
+      "50-60",
+      "160-170"
+    ],
+    "true_answer": [
+      "480",
+      "39",
+      "186"
+    ],
+    "is_error": false
+  },
+  "130": {
+    "id": 12021010200,
+    "task_type": "num_to_text",
+    "eval_type": "multi_all",
+    "llm_answer": [
+      "ije",
+      "benomima rati joka wija ma wija wija ma wija",
+      "benomima rati joka wija ma wija wija",
+      "mepina daemita moeto ma benomima rati beo daemita moeto",
+      "moeto idibi ma widoma mepija ka benomi ma moeto wija"
+    ],
+    "true_answer": [
+      [
+        "ena"
+      ],
+      [
+        "ijema rati",
+        "ije mepina"
+      ],
+      [
+        "benomima mepina"
+      ],
+      [
+        "wima mepija daemita moeto"
+      ],
+      [
+        "moeto wi ma wijama rati beo ka idibi"
+      ]
+    ],
+    "is_error": false
+  },
+  "131": {
+    "id": 12021020100,
+    "task_type": "match_letters",
+    "eval_type": "single",
+    "llm_answer": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "true_answer": [
+      "I",
+      "G",
+      "H",
+      "C",
+      "J",
+      "D",
+      "E",
+      "B",
+      "A",
+      "F"
+    ],
+    "is_error": false
+  },
+  "132": {
+    "id": 12021020200,
+    "task_type": "match_letters",
+    "eval_type": "single",
+    "llm_answer": [
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S"
+    ],
+    "true_answer": [
+      "O",
+      "P",
+      "M",
+      "N",
+      "S",
+      "K",
+      "R",
+      "L",
+      "Q"
+    ],
+    "is_error": false
+  },
+  "133": {
+    "id": 12021020300,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "peach pie",
+      "chicken",
+      "sugar",
+      "loaf of bread",
+      "beads",
+      "peach trees",
+      "piles of leaves",
+      "chicken egg",
+      "chocolate bar",
+      "ear of corn"
+    ],
+    "true_answer": [
+      "blade of grass",
+      "sweet (adj.)",
+      "tree",
+      "blood",
+      "bread",
+      "leaves"
+    ],
+    "is_error": false
+  },
+  "134": {
+    "id": 12021020400,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "ma:k’yawe",
+      "homayanne",
+      [
+        "mu:chikwa"
+      ],
+      "hom",
+      "mi’le",
+      "ade k’yawe"
+    ],
+    "true_answer": [
+      "k’ose",
+      "homanne",
+      "tree",
+      "shi’le",
+      "k’yawe",
+      "miwe",
+      "beya:we"
+    ],
+    "is_error": false
+  },
+  "135": {
+    "id": 12021020500,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "field of grass"
+    ],
+    "true_answer": [
+      "salt lake"
+    ],
+    "is_error": false
+  },
+  "136": {
+    "id": 12021030100,
+    "task_type": "translation",
+    "eval_type": "multi_all",
+    "llm_answer": [
+      "How many women will look after this man?",
+      "What food will you eat?",
+      "Which child is white?",
+      "How many men looked after that child?",
+      "That old woman saw one canoe."
+    ],
+    "true_answer": [
+      [
+        "How many women will this old man look after?"
+      ],
+      [
+        "These women will eat two things."
+      ],
+      [
+        "Which child arrived?"
+      ],
+      [
+        "How many men will see the wild children?",
+        "How many men will the wild children see?"
+      ],
+      [
+        "Those women saw one canoe."
+      ]
+    ],
+    "is_error": false
+  },
+  "137": {
+    "id": 12021030200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "Navila waga leyamatasi minawena namwaya",
+      "Bibani dimdim tetala tauwau leyamatasi vivila biyamatasi",
+      "Navila gwadi magudiwena kwevila bunukwa",
+      "Amtona navasi yena minasina dakuna",
+      "Tetala natala ka’ukwa bikota mtona"
+    ],
+    "true_answer": [
+      "Kevila waga legisesi nunumwaya minasiwena?",
+      "Biyamatasi gwadi magudina gudikabitam tevasi dimdim mtosina.",
+      "Gudivila gugwadi bikamkwamsi bunukwa minasina?",
+      "Aminana vivila lebani yena minasiwena namanabweta?",
+      "Legisesi tomwaya mtowena nayu ka’ukwa nagasisi."
+    ],
+    "is_error": false
+  },
+  "138": {
+    "id": 12021040200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "tʊ́rʊ́tʊ̂",
+      "tɪ̃́rɛ̀wʊ̃́",
+      "túbі́tɪ́kó",
+      [
+        "tɪ̃́ɲ́yɪ̃́tɪ̃́ɲ́yẽ́",
+        "tɪ̃́rɪ̀tɪ̃́yã̀"
+      ],
+      "tɪ̃́bɛ́tɪ̃́kʷʊ̃́",
+      "tí́rі́tṹyõ̀tɪ̃́rõ̀",
+      "tʊ́hʷɔ̀tʊ́gâ"
+    ],
+    "true_answer": [
+      "tʊ́rʊ́tʊ́tʊ̀",
+      "tɪrɛ̀tʊ̃́wʊ̃́",
+      "túbі́túkó",
+      "ńtɪ̃́yẽ́ tɪ̀rɪ̀tɪ̃̀yã̀",
+      "tʊ́bɛ́tʊ̃́kʷʊ̃́",
+      "tі́rі́tɪ̃̀yõ̀tũ̀rõ̀",
+      "tʊ̀hʷɔ̀tʊ́gà"
+    ],
+    "is_error": false
+  },
+  "139": {
+    "id": 12021050100,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "I will hug you",
+      "I will arrive for it",
+      "he did something",
+      "you left us",
+      "I will hunt",
+      "he/she/it left"
+    ],
+    "true_answer": [
+      "I hugged you",
+      "he will bite us",
+      "I slept",
+      "we cut them up",
+      "I hunted",
+      "he left"
+    ],
+    "is_error": false
+  },
+  "140": {
+    "id": 12021050200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "iknarinaha",
+      "nimoron",
+      "tsizahaboro",
+      "papery",
+      [
+        "pikharapyry",
+        "zahapapyry"
+      ],
+      "tsimypiksi",
+      "pibeze"
+    ],
+    "true_answer": [
+      "tsimynarahanaha",
+      "ikmoro",
+      "tsikmyboro",
+      "mysipery",
+      "pahaharapyryk",
+      "tsipiksi",
+      "ibeze"
+    ],
+    "is_error": false
+  },
+  "141": {
+    "id": 12022010100,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "I give them to you_{sg}"
+    ],
+    "true_answer": [
+      "I give them to you_{pl}."
+    ],
+    "is_error": false
+  },
+  "142": {
+    "id": 12022010200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "I give him to you",
+      "you give me to you",
+      "he gives you to me"
+    ],
+    "true_answer": [
+      "he gives him to us",
+      "you_{pl} give me to him",
+      "they give us to you_{sg}"
+    ],
+    "is_error": false
+  },
+  "143": {
+    "id": 12022010300,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "wəŝʷatʷən",
+      "satʷən",
+      "sašʼtʷən",
+      "wəšʼtʷən",
+      "šʼatʷan"
+    ],
+    "true_answer": [
+      "ŝʷəsənatʷan",
+      "asəŝʷtʷan",
+      "šʼəwtʷan",
+      "wašʼtʷən",
+      "ašʼəntʷan"
+    ],
+    "is_error": false
+  },
+  "144": {
+    "id": 12022020100,
+    "task_type": "match_letters",
+    "eval_type": "single",
+    "llm_answer": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V",
+      "W",
+      "X",
+      "Y",
+      "Z"
+    ],
+    "true_answer": [
+      "G",
+      "N",
+      "R",
+      "M",
+      "S",
+      "D",
+      "I",
+      "Z",
+      "K",
+      "C",
+      "L",
+      "V",
+      "B",
+      "U",
+      "A",
+      "F",
+      "H",
+      "T",
+      "E",
+      "Q",
+      "P",
+      "W",
+      "O",
+      "J",
+      "Y",
+      "X"
+    ],
+    "is_error": false
+  },
+  "145": {
+    "id": 12022020200,
+    "task_type": "translation",
+    "eval_type": "multi_any",
+    "llm_answer": [
+      "he lays it down",
+      "he tears them in two",
+      [
+        "he has one",
+        "he scatters it"
+      ]
+    ],
+    "true_answer": [
+      [
+        "he lies",
+        "it lies",
+        "he/it lies",
+        "he is lying down",
+        "he/it is lying down",
+        "it is lying down",
+        "he/it lies, is lying down",
+        "he lies, is lying down",
+        "it lies, is lying down"
+      ],
+      [
+        "he gets one"
+      ],
+      [
+        [
+          "he breaks it in several places",
+          "he breaks them"
+        ]
+      ]
+    ],
+    "is_error": false
+  },
+  "146": {
+    "id": 12022020300,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "achánnàaka",
+      "achanni",
+      [
+        "apòotka",
+        "apotòoli",
+        "apóttòoka"
+      ],
+      [
+        "atanayli",
+        "atánnayka"
+      ]
+    ],
+    "true_answer": [
+      "ɬilli",
+      "ɬíllafka",
+      "ɬipìili",
+      "achanàali"
+    ],
+    "is_error": false
+  },
+  "147": {
+    "id": 12022030100,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "I ask if my grandfather calls",
+      "I will not work in Upington",
+      "The woman is afraid of the dog",
+      "It is I who will call",
+      "Whom do you see",
+      "Who likes me"
+    ],
+    "true_answer": [
+      "I ask if it is you_{pl} whom my grandfather calls.",
+      "I will not work in Upington.",
+      "The woman is afraid of my dog.",
+      "It is I who will call you_{sg}.",
+      "Whom do you_{pl} see?",
+      "Who likes me?"
+    ],
+    "is_error": false
+  },
+  "148": {
+    "id": 12022030200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "ɡǀi aŋki na ǃʔai u ǁãu",
+      "ǂhun ke ǃaukea ŋ ɡǀa",
+      "kiɟa xae u si ǂqheeke",
+      "ŋ kacuuʔi ŋ cuu xae a ǂʔii u ŋǁa ǃuu",
+      "ɟanasa xae si ǀqhõʕo",
+      "u ŋǀii ŋǀŋ"
+    ],
+    "true_answer": [
+      "i xaŋki ke ǁu si !ʔai a ǁãu",
+      "a kee ŋ ǂhun ǃaukea ŋǁa",
+      "kiɟa xae u si ǂqheeke ŋǁa",
+      "na kacuuʔi ŋ ɡǀi ǃuu xae a ǂʔii ŋǁa",
+      "cuu xae si ǀqhõʕo ŋ !haeke",
+      "gǀu ŋǀii i"
+    ],
+    "is_error": false
+  },
+  "149": {
+    "id": 12022050100,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "phala",
+      "philà"
+    ],
+    "true_answer": [
+      "phia¹¹"
+    ],
+    "is_error": false
+  },
+  "150": {
+    "id": 12022050200,
+    "task_type": "fill_blanks",
+    "eval_type": "single",
+    "llm_answer": [
+      "kiʔ⁴²",
+      "ha⁵⁵",
+      "pha⁵⁵",
+      "ikaʔ",
+      "za⁵⁵",
+      "taːiʔ⁴²",
+      "na⁵⁵",
+      "zaʔ²⁴",
+      "phaːʔ⁴²",
+      "piai³³",
+      "thaːiʔ⁴²",
+      "ta³³"
+    ],
+    "true_answer": [
+      "liʔ²⁴",
+      "taːnʔ⁴²",
+      "pha⁵⁵",
+      "ikaʔ",
+      "kaʔ²⁴",
+      "tapa",
+      "pa¹¹",
+      "mɨtay",
+      "taːiʔ⁴²",
+      "talàm",
+      "laːnʔ⁴²",
+      "lipùh",
+      "phu⁵⁵",
+      "pilàn",
+      "phiaːn¹¹",
+      "pia³³",
+      "phu⁵⁵",
+      "tha¹¹"
+    ],
+    "is_error": false
+  },
+  "151": {
+    "id": 12023010100,
+    "task_type": "fill_blanks",
+    "eval_type": "single",
+    "llm_answer": [
+      "ɨnetkayʼi",
+      "ɨnkɨrɨtʼi",
+      "ɨnpʼuhruʼi",
+      "ɨnherʼoi"
+    ],
+    "true_answer": [
+      "ɨnnetakʼa",
+      "ɨŋɡɨrʼɨ",
+      "ɨmpʼuhurʼu",
+      "ɨnherʼo"
+    ],
+    "is_error": false
+  },
+  "152": {
+    "id": 12023010200,
+    "task_type": "fill_blanks",
+    "eval_type": "single",
+    "llm_answer": [
+      "herʼoŋ",
+      "ɨniʂpaʔ",
+      "aplaʔ",
+      "ʂurʼuŋ",
+      "hɨkʼa",
+      "ʂawʂan",
+      "akʼalaʔ",
+      "pʼɨhna",
+      "hɨkʼaŋ",
+      "ɨndeeʔ"
+    ],
+    "true_answer": [
+      "I smoothed (it) out",
+      "I left",
+      "it was opened",
+      "ʂurʼuy",
+      "pirinʼ",
+      "ɨnʂawaʦʼa",
+      "kʼaaniʔ",
+      "ɨmpʼɨhanaʔ",
+      "ahɨka",
+      "ɨniplaʔ"
+    ],
+    "is_error": false
+  },
+  "153": {
+    "id": 12023020100,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "She remembered the blood to her",
+      "I remembered the banana",
+      "The man brought the house to her"
+    ],
+    "true_answer": [
+      "She remembered the woman.",
+      "I ate the banana.",
+      "You_{sg} gave the man’s house to him."
+    ],
+    "is_error": false
+  },
+  "154": {
+    "id": 12023020300,
+    "task_type": "translation",
+    "eval_type": "multi_all",
+    "llm_answer": [
+      "pita naikute apukary",
+      "nuta pitxipary sykaru hãtakurukary",
+      "ywa pitxiparyte ãpurãã nutamukary",
+      "kyky hãtakuru sytu uãtary",
+      "nuta mynanu xinhikary",
+      "pita nytxipary nhikary"
+    ],
+    "true_answer": [
+      [
+        "aiku papukary",
+        "pita apukary aiku"
+      ],
+      [
+        "pykanawate nymynaru hãtakurumukary",
+        "nuta mynaru pykanawate hãtakurumukary"
+      ],
+      [
+        "pĩpurããte ymynanu nutamukary",
+        "ywa mynanu pĩpurããte nutamukary"
+      ],
+      [
+        "hãtakuru herẽka ãtary kyky",
+        "kyky ãtary hãtakuru herẽka"
+      ],
+      [
+        "ukĩtxi nhixinhikary",
+        "nuta xinhikary ukĩtxi"
+      ],
+      [
+        "nhitxiparyte pinhikary",
+        "pita nhikary nhitxiparyte"
+      ]
+    ],
+    "is_error": false
+  },
+  "155": {
+    "id": 12023030100,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "You_{pl} shuddered",
+      "You_{pl} cried",
+      "Oh, we were cut",
+      "You_{pl} left him behind",
+      "Aw, we were laughed at"
+    ],
+    "true_answer": [
+      "We shuddered.",
+      "He really cried.",
+      "I really spat on you_{sg} in vain.",
+      "Aw, he left you_{pl} behind.",
+      "Oh, you_{sg} laughed at him in vain!"
+    ],
+    "is_error": false
+  },
+  "156": {
+    "id": 12023030200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "u-tamab",
+      "ob-dahetok",
+      "nakum-huɣanab",
+      "um-otab",
+      "ebe-keseh"
+    ],
+    "true_answer": [
+      "a-tameb",
+      "obat-dahetok",
+      "nambam-hoɣeb",
+      "be-utanab",
+      "ibume-kisanah"
+    ],
+    "is_error": false
+  },
+  "157": {
+    "id": 12023040100,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "as you see him",
+      "I stop us",
+      "you ask them",
+      "you help them"
+    ],
+    "true_answer": [
+      "as he sees you_{pl}",
+      "he stops us",
+      "you_{pl} ask him",
+      "I help you_{pl}"
+    ],
+    "is_error": false
+  },
+  "158": {
+    "id": 12023040200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "nikakwēcimānānakoyāhkwāwi",
+      "nimawinēskomikowāw",
+      "kiniwīcihik",
+      "kiwāpamāw",
+      "ninakiniwak"
+    ],
+    "true_answer": [
+      "kakwēcimāyāhkwāwi",
+      "kimawinēskomikowāwak",
+      "niwıcihikwak",
+      "kiwāpamāwak",
+      "kinakinitināwāw"
+    ],
+    "is_error": false
+  },
+  "159": {
+    "id": 12023050100,
+    "task_type": "text_to_num",
+    "eval_type": "single",
+    "llm_answer": [
+      "1008",
+      "105"
+    ],
+    "true_answer": [
+      "810",
+      "88"
+    ],
+    "is_error": false
+  },
+  "160": {
+    "id": 12023050200,
+    "task_type": "num_to_text",
+    "eval_type": "single",
+    "llm_answer": [
+      "beɲjaaga na niŋkin",
+      "sicyɛɛre na beɲjaaga na niŋkin",
+      "sicyɛɛre na beetaanre na baashuunni",
+      "ŋkwuu taanre na beeshuunni na kaŋkuro",
+      "kampwɔhii sicyɛɛre na beetaanre na beɲjaaga na baaricyɛɛre"
+    ],
+    "true_answer": [
+      "kɛ na kaŋkuro",
+      "ŋkuu na beɲjaaga na baaricyɛɛre",
+      "ŋkuu na beetaanre na kɛ na shuunni",
+      "kampwoo na taanre",
+      "kampwɔhii taanre na ŋkwuu sicyɛɛre na kɛ na sicyɛɛre"
+    ],
+    "is_error": false
+  },
+  "161": {
+    "id": 12024010100,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "you(sg) lead him",
+      "I bite you(du)",
+      "I catch them(pl)",
+      "I will wait for you(du)",
+      "we(pl) see him"
+    ],
+    "true_answer": [
+      "you(sg) lead him",
+      "you(du) will bite me",
+      "I caught them(pl)",
+      "I will wait for you(pl)",
+      "we(pl) send him"
+    ],
+    "is_error": false
+  },
+  "162": {
+    "id": 12024010200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "nejalhunənet",
+      "mətkulhun",
+      "enekmitənew",
+      "nejinŋivŋətək",
+      "nejelleŋətək"
+    ],
+    "true_answer": [
+      "jelhuŋnet",
+      "mətəjgolan",
+      "kenakmellaŋtək",
+      "nekunŋivŋətək",
+      "inelletək"
+    ],
+    "is_error": false
+  },
+  "163": {
+    "id": 12024020100,
+    "task_type": "match_letters",
+    "eval_type": "single",
+    "llm_answer": [
+      "D",
+      "B",
+      "A",
+      "C"
+    ],
+    "true_answer": [
+      "D",
+      "C",
+      "B",
+      "A"
+    ],
+    "is_error": false
+  },
+  "164": {
+    "id": 12024020200,
+    "task_type": "translation",
+    "eval_type": "multi_any",
+    "llm_answer": [
+      "woman",
+      "boy",
+      "male zebra",
+      "stick",
+      "giraffe’s body",
+      "female leopard"
+    ],
+    "true_answer": [
+      [
+        "car (= short lorry)",
+        "car",
+        "short lorry"
+      ],
+      [
+        "tall cooking pots"
+      ],
+      [
+        "female thief"
+      ],
+      [
+        "zebras"
+      ],
+      [
+        "(short, thick) tail",
+        "short tail",
+        "thick tail"
+      ],
+      [
+        "leopards"
+      ]
+    ],
+    "is_error": false
+  },
+  "165": {
+    "id": 12024020300,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "gogogogosa uhuyitiko",
+      "hazzakosa sisimibiko",
+      "panjubeema kokwanako",
+      "gogogobesa slame",
+      "makokoma eratiko",
+      "panjubema mizigo"
+    ],
+    "true_answer": [
+      "uphukwama gogogogo",
+      "shumukosa dongoko",
+      "ruubiitcha puphubii",
+      "mu’akoeta uhuyitibee",
+      "makuitcha eratibii",
+      "wiribiisa pophoko"
+    ],
+    "is_error": false
+  },
+  "166": {
+    "id": 12024030100,
+    "task_type": "fill_blanks",
+    "eval_type": "single",
+    "llm_answer": [
+      "Kuraiane",
+      "Gwam",
+      "Maraga",
+      "Abia",
+      "Tawth",
+      "Trafe",
+      "Skri",
+      "Nfiyam",
+      "Nakre",
+      "Mabata"
+    ],
+    "true_answer": [
+      "Kurai",
+      "Trafe",
+      "Mea",
+      "Naimr",
+      "Skri",
+      "Nfiyam",
+      "Marua",
+      "Wafine",
+      "Tawth",
+      "Abia",
+      "Wims",
+      "Gwam",
+      "Nakre",
+      "Maraga",
+      "Mabata"
+    ],
+    "is_error": false
+  },
+  "167": {
+    "id": 12024030200,
+    "task_type": "fill_blanks",
+    "eval_type": "single",
+    "llm_answer": [
+      "Gwamane",
+      "M1",
+      "M1",
+      "M2",
+      [
+        "Mabata",
+        "ngth"
+      ]
+    ],
+    "true_answer": [
+      "bäiŋam rä",
+      "enat yé",
+      "zath ŋare rä",
+      "nge yé",
+      "Nakreane",
+      "rä"
+    ],
+    "is_error": false
+  },
+  "168": {
+    "id": 12024030300,
+    "task_type": "other",
+    "eval_type": "single",
+    "llm_answer": [
+      "Skri Abiane ngth yé"
+    ],
+    "true_answer": [
+      "Skri Abiaane bäiŋaf yé."
+    ],
+    "is_error": false
+  },
+  "169": {
+    "id": 12024040100,
+    "task_type": "match_letters",
+    "eval_type": "single",
+    "llm_answer": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "true_answer": [
+      "C",
+      "I",
+      "B",
+      "H",
+      "F",
+      "D",
+      "J",
+      "E",
+      "A",
+      "G",
+      "M",
+      "Q",
+      "T",
+      "S",
+      "P",
+      "L",
+      "K",
+      "N",
+      "R",
+      "O"
+    ],
+    "is_error": false
+  },
+  "170": {
+    "id": 12024040200,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "foot",
+      "flip-flops",
+      "little finger"
+    ],
+    "true_answer": [
+      "finger",
+      "little hand",
+      "toe"
+    ],
+    "is_error": false
+  },
+  "171": {
+    "id": 12024040300,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "dâw pôog",
+      "yak yaa’",
+      "sôb dak",
+      "dâw tôoj dâw"
+    ],
+    "true_answer": [
+      "nâx piis",
+      "taax pis",
+      "dâw tʉm",
+      "dâw tôg tôog"
+    ],
+    "is_error": false
+  },
+  "172": {
+    "id": 12024050100,
+    "task_type": "translation",
+    "eval_type": "multi_any",
+    "llm_answer": [
+      "The man is running.",
+      "The white man will feed the dog.",
+      "The boys will cook the bread.",
+      "The women will chase the boy."
+    ],
+    "true_answer": [
+      [
+        "The man will run."
+      ],
+      [
+        "The white man fed the dogs."
+      ],
+      [
+        "The boys/girls (children) are baking the bread.",
+        "The boys/girls are baking the bread.",
+        "The children are baking the bread."
+      ],
+      [
+        "The woman is chasing the boy."
+      ]
+    ],
+    "is_error": false
+  },
+  "173": {
+    "id": 12024050200,
+    "task_type": "other",
+    "eval_type": "single",
+    "llm_answer": [
+      "♀",
+      "♀",
+      "♂",
+      "♀"
+    ],
+    "true_answer": [
+      "♂",
+      "♀",
+      "?",
+      "♂"
+    ],
+    "is_error": false
+  },
+  "174": {
+    "id": 12024050301,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "ji-jakudukudulu wakuku karrilu-yngkarri",
+      "rra-walkuru rru-bardibardilu linji-nhanawalu",
+      "nya-bardibardi nyu-marralngujilu munanga",
+      "kilu-tha kiwa-wani"
+    ],
+    "true_answer": [
+      "ji-wakukulu karrinju-athama rra-ardu",
+      "rru-walkurulu jalanda-wudurrumanji li-bardibardi",
+      "nyu-malbulu kanyilu-yabima nya-yanyuwa",
+      "wunala ki-wanila"
+    ],
+    "is_error": false
+  },
+  "175": {
+    "id": 12024050302,
+    "task_type": "translation",
+    "eval_type": "single",
+    "llm_answer": [
+      "ki-jakudukudulu karrilu-yngkarri",
+      "li-walkuru kanda-wudurrumala kalalu-bardibardi",
+      "kalalu-bardibardi marralngujilu rru-yanyuwala",
+      "wunala kanda-waninji"
+    ],
+    "true_answer": [
+      "ki-wakukulu karrilu-athama rra-ardu",
+      "rru-walkurulu jalanda-wudurrumanji li-bardibardi",
+      "ki-malbulu kilu-yabima yanyuwa",
+      "wunala ka-wanila"
+    ],
+    "is_error": false
+  }
+}

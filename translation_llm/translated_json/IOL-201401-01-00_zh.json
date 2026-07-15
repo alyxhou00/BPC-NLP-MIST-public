@@ -1,0 +1,25 @@
+{
+  "id": "032014010100",
+  "context": "以下为贝纳贝纳语的一些动词形式及其汉语翻译:\n\nnohobe | 我在打他\nkahalune | 我们将打你\nnokoho'ibe | 我们俩在打你\nnolenufu'inagihe | 因为我们俩在刺你们\nnolifi'ibe | 你们俩在刺我们\nnofunagihe | 因为我在刺他\nnofine | 你在刺他\nnifila'ibe | 你们俩将刺我\nnonahatagihe | 因为你在打我\nlenahalube | 我将打你们\nnahalanagihe | 因为你们将打我\nlahala'ibe | 你们俩将打我们\nnofutagihe | 因为我们在刺他\nlenifilu'ibe | 我们俩将刺你们\nnoho'inagihe | 因为我们俩在打他",
+  "query": "翻译成汉语:\n\n1. nonifi'be\n2. halu'ibe\n3. lifilatagihe\n4. nokufune\n5. nolahanagihe.",
+  "footnote": "贝纳贝纳语属于跨新几内亚语系. 在巴布亚新几内亚, 大约四万五千人使用该语言.",
+  "answer": [
+    "你们在刺我",
+    "我们俩将打他",
+    "因为你将刺我们",
+    "我们在刺你",
+    "因为你们在打我们"
+  ],
+  "explanation": "",
+  "work_lang": "eng_Latn",
+  "instr_lang": "cmn_Hans",
+  "task_lang": [
+    "bef_Hani"
+  ],
+  "task_type": "translation",
+  "translation_ordering": "rosetta-stone",
+  "problem_category": [
+    "morphology"
+  ],
+  "eval_type": "single"
+}

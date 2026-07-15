@@ -1,0 +1,48 @@
+You are given:
+* An English Linguistic Exam (TXT file converted from PDF) for one single year with its solutions (TXT file converted from PDF).
+* The JSON representation of one subtask from one task in that year's English exam (referred to as "English JSON").
+* The {working_language} version of the exam (TXT file converted from PDF) and its solutions (TXT file converted from PDF, referred to as "PDFs" below for simplicity).
+
+Objective: Generate a JSON object for the subtask ({task_language}) of the {working_language} exam.
+This JSON should follow the structural format of the English JSON.
+
+Steps:
+1. Target the "{task_language}" Problem:
+    Isolate the "{task_language}" problem data. This data should never be modified.
+2. Structural Template: 
+    Use the English JSON as the structural basis for your new {working_language} JSON.
+3. Field Handling:
+    * Copy directly from English JSON: For the "{task_language}" problem, copy the values of these fields from the English JSON: "explanation", "work_lang", "task_lang", "task_type", "translation_ordering", "problem_category", "eval_type"
+    * ID: Take "id" from the English JSON and replace its first two digits with "{id_prefix}" (English IDs start with "01"; {working_language} IDs start with "{id_prefix}").
+    * Instruction language code: "work_lang" records the corpus's working language (always "eng_Latn", copied unchanged from the English JSON — see above). The field "instr_lang" records the language the instructions are written in: in the English JSON it's "eng_Latn", but in the {working_language} JSON it should be "{working_language_code}_{working_language_script_code}".
+    * Extract from {working_language} PDFs: For all remaining fields, populate them with the corresponding content extracted from the {working_language} PDFs.
+    * Content Adaptation: The English JSON models how PDF content should appear in the JSON. If its content isn't a direct PDF copy (e.g., it's formatted/structured),
+    then similarly adapt the {working_language} PDF content to match this presentation style and any processing evident in the English JSON.
+
+The extracted text from PDFs as well as the English JSON is given below:
+
+English PDFs:
+```
+{english_booklet}
+```
+```
+{english_solution}
+```
+
+
+{working_language} PDFs:
+```
+{working_language_booklet}
+```
+```
+{working_language_solution}
+```
+
+
+English JSON:
+```
+{json_object}
+```
+
+Make sure the JSON itself is parsable with json.loads() in Python.
+Output only the JSON object and nothing else.
